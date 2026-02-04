@@ -1,0 +1,1992 @@
+2026-02-03 22:50:53,114 | INFO | gpu_engine | Loading YOLO face detector...
+2026-02-03 22:50:53,293 | INFO | gpu_engine | YOLO running on CUDA
+2026-02-03 22:50:53,293 | INFO | gpu_engine | Loading InsightFace buffalo_s...
+2026-02-03 22:50:53,873 | INFO | gpu_engine | InsightFace model ready
+2026-02-03 22:50:53,874 | INFO | gpu_engine | Loaded 6 faces from DB for recognition
+2026-02-03 22:50:53,888 | INFO | gpu_engine | 🚀 Starting GPU Face Engine on :8000
+2026-02-04 09:27:24,957 | INFO | gpu_engine | Loading YOLO face detector...
+2026-02-04 09:27:25,009 | INFO | gpu_engine | YOLO running on CPU
+2026-02-04 09:27:25,009 | INFO | gpu_engine | Loading InsightFace buffalo_s...
+2026-02-04 09:27:26,053 | INFO | gpu_engine | InsightFace model ready
+2026-02-04 09:27:26,054 | INFO | gpu_engine | Loaded 6 faces from DB for recognition
+2026-02-04 09:27:26,072 | INFO | gpu_engine | 🚀 Starting GPU Face Engine on :8000
+2026-02-04 09:27:36,735 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:36,736 | INFO | gpu_engine | Payload size (b64 chars): 181952
+2026-02-04 09:27:36,736 | INFO | gpu_engine | Decoded image bytes: 136464
+2026-02-04 09:27:36,846 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:36,863 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:36,864 | INFO | gpu_engine | Frame processed in 128.38 ms
+2026-02-04 09:27:36,990 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:36,991 | INFO | gpu_engine | Payload size (b64 chars): 44408
+2026-02-04 09:27:36,991 | INFO | gpu_engine | Decoded image bytes: 33306
+2026-02-04 09:27:37,023 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:37,038 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:37,038 | INFO | gpu_engine | Frame processed in 47.10 ms
+2026-02-04 09:27:37,254 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:37,254 | INFO | gpu_engine | Payload size (b64 chars): 130520
+2026-02-04 09:27:37,254 | INFO | gpu_engine | Decoded image bytes: 97890
+2026-02-04 09:27:37,288 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:37,302 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:37,302 | INFO | gpu_engine | Frame processed in 48.28 ms
+2026-02-04 09:27:37,520 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:37,520 | INFO | gpu_engine | Payload size (b64 chars): 156136
+2026-02-04 09:27:37,520 | INFO | gpu_engine | Decoded image bytes: 117100
+2026-02-04 09:27:37,552 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:37,566 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:37,566 | INFO | gpu_engine | Frame processed in 46.26 ms
+2026-02-04 09:27:37,787 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:37,787 | INFO | gpu_engine | Payload size (b64 chars): 202644
+2026-02-04 09:27:37,788 | INFO | gpu_engine | Decoded image bytes: 151981
+2026-02-04 09:27:37,826 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:37,839 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:37,839 | INFO | gpu_engine | Frame processed in 51.37 ms
+2026-02-04 09:27:38,053 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:38,053 | INFO | gpu_engine | Payload size (b64 chars): 190488
+2026-02-04 09:27:38,053 | INFO | gpu_engine | Decoded image bytes: 142865
+2026-02-04 09:27:38,078 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:38,089 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:38,089 | INFO | gpu_engine | Frame processed in 36.28 ms
+2026-02-04 09:27:38,314 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:38,315 | INFO | gpu_engine | Payload size (b64 chars): 142980
+2026-02-04 09:27:38,315 | INFO | gpu_engine | Decoded image bytes: 107233
+2026-02-04 09:27:38,339 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:38,349 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:38,349 | INFO | gpu_engine | Frame processed in 34.52 ms
+2026-02-04 09:27:38,586 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:38,586 | INFO | gpu_engine | Payload size (b64 chars): 239888
+2026-02-04 09:27:38,586 | INFO | gpu_engine | Decoded image bytes: 179916
+2026-02-04 09:27:38,616 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:38,627 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:38,627 | INFO | gpu_engine | Frame processed in 41.09 ms
+2026-02-04 09:27:38,847 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:38,847 | INFO | gpu_engine | Payload size (b64 chars): 183112
+2026-02-04 09:27:38,847 | INFO | gpu_engine | Decoded image bytes: 137334
+2026-02-04 09:27:38,870 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:38,878 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:38,878 | INFO | gpu_engine | Frame processed in 31.34 ms
+2026-02-04 09:27:39,127 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:39,127 | INFO | gpu_engine | Payload size (b64 chars): 191764
+2026-02-04 09:27:39,127 | INFO | gpu_engine | Decoded image bytes: 143821
+2026-02-04 09:27:39,152 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:39,162 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:39,162 | INFO | gpu_engine | Frame processed in 35.43 ms
+2026-02-04 09:27:39,383 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:39,383 | INFO | gpu_engine | Payload size (b64 chars): 228416
+2026-02-04 09:27:39,383 | INFO | gpu_engine | Decoded image bytes: 171311
+2026-02-04 09:27:39,411 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:39,421 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:39,422 | INFO | gpu_engine | Frame processed in 38.54 ms
+2026-02-04 09:27:39,652 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:39,652 | INFO | gpu_engine | Payload size (b64 chars): 183552
+2026-02-04 09:27:39,652 | INFO | gpu_engine | Decoded image bytes: 137664
+2026-02-04 09:27:39,681 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:39,694 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:39,694 | INFO | gpu_engine | Frame processed in 41.92 ms
+2026-02-04 09:27:39,922 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:39,922 | INFO | gpu_engine | Payload size (b64 chars): 172264
+2026-02-04 09:27:39,922 | INFO | gpu_engine | Decoded image bytes: 129196
+2026-02-04 09:27:39,947 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:39,958 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:39,958 | INFO | gpu_engine | Frame processed in 35.68 ms
+2026-02-04 09:27:40,182 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:40,182 | INFO | gpu_engine | Payload size (b64 chars): 250704
+2026-02-04 09:27:40,182 | INFO | gpu_engine | Decoded image bytes: 188027
+2026-02-04 09:27:40,207 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:40,218 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:40,218 | INFO | gpu_engine | Frame processed in 36.50 ms
+2026-02-04 09:27:40,452 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:40,452 | INFO | gpu_engine | Payload size (b64 chars): 336980
+2026-02-04 09:27:40,453 | INFO | gpu_engine | Decoded image bytes: 252734
+2026-02-04 09:27:40,481 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:40,493 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:40,493 | INFO | gpu_engine | Frame processed in 40.56 ms
+2026-02-04 09:27:40,725 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:40,725 | INFO | gpu_engine | Payload size (b64 chars): 355980
+2026-02-04 09:27:40,725 | INFO | gpu_engine | Decoded image bytes: 266984
+2026-02-04 09:27:40,749 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:40,758 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:40,758 | INFO | gpu_engine | Frame processed in 33.58 ms
+2026-02-04 09:27:40,985 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:40,985 | INFO | gpu_engine | Payload size (b64 chars): 329720
+2026-02-04 09:27:40,985 | INFO | gpu_engine | Decoded image bytes: 247289
+2026-02-04 09:27:41,010 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:41,020 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:41,021 | INFO | gpu_engine | Frame processed in 35.36 ms
+2026-02-04 09:27:41,256 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:41,256 | INFO | gpu_engine | Payload size (b64 chars): 346808
+2026-02-04 09:27:41,256 | INFO | gpu_engine | Decoded image bytes: 260105
+2026-02-04 09:27:41,280 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:41,289 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:41,289 | INFO | gpu_engine | Frame processed in 32.67 ms
+2026-02-04 09:27:41,517 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:41,517 | INFO | gpu_engine | Payload size (b64 chars): 377660
+2026-02-04 09:27:41,517 | INFO | gpu_engine | Decoded image bytes: 283245
+2026-02-04 09:27:41,543 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:41,555 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:41,555 | INFO | gpu_engine | Frame processed in 38.00 ms
+2026-02-04 09:27:41,786 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:41,786 | INFO | gpu_engine | Payload size (b64 chars): 367300
+2026-02-04 09:27:41,786 | INFO | gpu_engine | Decoded image bytes: 275473
+2026-02-04 09:27:41,816 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:41,826 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:41,827 | INFO | gpu_engine | Frame processed in 40.86 ms
+2026-02-04 09:27:42,051 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:42,051 | INFO | gpu_engine | Payload size (b64 chars): 389912
+2026-02-04 09:27:42,052 | INFO | gpu_engine | Decoded image bytes: 292434
+2026-02-04 09:27:42,083 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:42,094 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:42,094 | INFO | gpu_engine | Frame processed in 42.88 ms
+2026-02-04 09:27:42,315 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:42,315 | INFO | gpu_engine | Payload size (b64 chars): 420860
+2026-02-04 09:27:42,315 | INFO | gpu_engine | Decoded image bytes: 315644
+2026-02-04 09:27:42,341 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:42,350 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:42,350 | INFO | gpu_engine | Frame processed in 35.19 ms
+2026-02-04 09:27:42,577 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:42,577 | INFO | gpu_engine | Payload size (b64 chars): 428768
+2026-02-04 09:27:42,578 | INFO | gpu_engine | Decoded image bytes: 321574
+2026-02-04 09:27:42,606 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:42,616 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:42,617 | INFO | gpu_engine | Frame processed in 39.20 ms
+2026-02-04 09:27:42,882 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:42,882 | INFO | gpu_engine | Payload size (b64 chars): 412672
+2026-02-04 09:27:42,883 | INFO | gpu_engine | Decoded image bytes: 309502
+2026-02-04 09:27:42,908 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:42,917 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:42,918 | INFO | gpu_engine | Frame processed in 35.09 ms
+2026-02-04 09:27:43,118 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:43,118 | INFO | gpu_engine | Payload size (b64 chars): 368444
+2026-02-04 09:27:43,118 | INFO | gpu_engine | Decoded image bytes: 276332
+2026-02-04 09:27:43,146 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:43,156 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:43,156 | INFO | gpu_engine | Frame processed in 37.92 ms
+2026-02-04 09:27:44,147 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:44,147 | INFO | gpu_engine | Payload size (b64 chars): 350268
+2026-02-04 09:27:44,147 | INFO | gpu_engine | Decoded image bytes: 262701
+2026-02-04 09:27:44,183 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:44,198 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:44,198 | INFO | gpu_engine | Frame processed in 51.27 ms
+2026-02-04 09:27:44,420 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:44,420 | INFO | gpu_engine | Payload size (b64 chars): 365456
+2026-02-04 09:27:44,420 | INFO | gpu_engine | Decoded image bytes: 274092
+2026-02-04 09:27:44,461 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:44,475 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:44,475 | INFO | gpu_engine | Frame processed in 54.92 ms
+2026-02-04 09:27:44,684 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:44,684 | INFO | gpu_engine | Payload size (b64 chars): 328504
+2026-02-04 09:27:44,685 | INFO | gpu_engine | Decoded image bytes: 246376
+2026-02-04 09:27:44,717 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:44,731 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:44,732 | INFO | gpu_engine | Frame processed in 47.40 ms
+2026-02-04 09:27:44,957 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:44,958 | INFO | gpu_engine | Payload size (b64 chars): 445848
+2026-02-04 09:27:44,958 | INFO | gpu_engine | Decoded image bytes: 334386
+2026-02-04 09:27:44,993 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:45,008 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:45,008 | INFO | gpu_engine | Frame processed in 50.32 ms
+2026-02-04 09:27:45,271 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:45,271 | INFO | gpu_engine | Payload size (b64 chars): 437256
+2026-02-04 09:27:45,272 | INFO | gpu_engine | Decoded image bytes: 327941
+2026-02-04 09:27:45,314 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:45,328 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:45,328 | INFO | gpu_engine | Frame processed in 56.79 ms
+2026-02-04 09:27:45,548 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:45,548 | INFO | gpu_engine | Payload size (b64 chars): 311736
+2026-02-04 09:27:45,548 | INFO | gpu_engine | Decoded image bytes: 233800
+2026-02-04 09:27:45,581 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:45,594 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:45,594 | INFO | gpu_engine | Frame processed in 46.16 ms
+2026-02-04 09:27:45,789 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:45,789 | INFO | gpu_engine | Payload size (b64 chars): 155048
+2026-02-04 09:27:45,789 | INFO | gpu_engine | Decoded image bytes: 116285
+2026-02-04 09:27:45,813 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:45,822 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:45,822 | INFO | gpu_engine | Frame processed in 33.08 ms
+2026-02-04 09:27:46,050 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:46,050 | INFO | gpu_engine | Payload size (b64 chars): 275888
+2026-02-04 09:27:46,050 | INFO | gpu_engine | Decoded image bytes: 206914
+2026-02-04 09:27:46,079 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:46,137 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:46,138 | INFO | gpu_engine | Match → name=Unknown, sim=0.119, cat=unknown, person_id=
+2026-02-04 09:27:46,138 | INFO | gpu_engine | Frame processed in 88.10 ms
+2026-02-04 09:27:46,326 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:46,326 | INFO | gpu_engine | Payload size (b64 chars): 300940
+2026-02-04 09:27:46,327 | INFO | gpu_engine | Decoded image bytes: 225703
+2026-02-04 09:27:46,352 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:46,400 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:46,401 | INFO | gpu_engine | Match → name=Naveen, sim=0.515, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:27:46,401 | INFO | gpu_engine | Frame processed in 74.33 ms
+2026-02-04 09:27:46,591 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:46,591 | INFO | gpu_engine | Payload size (b64 chars): 235056
+2026-02-04 09:27:46,592 | INFO | gpu_engine | Decoded image bytes: 176292
+2026-02-04 09:27:46,617 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:46,661 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:46,661 | INFO | gpu_engine | Match → name=Unknown, sim=0.044, cat=unknown, person_id=
+2026-02-04 09:27:46,662 | INFO | gpu_engine | Frame processed in 70.09 ms
+2026-02-04 09:27:46,853 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:46,853 | INFO | gpu_engine | Payload size (b64 chars): 254624
+2026-02-04 09:27:46,853 | INFO | gpu_engine | Decoded image bytes: 190968
+2026-02-04 09:27:46,876 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:46,924 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:46,924 | INFO | gpu_engine | Match → name=Unknown, sim=0.065, cat=unknown, person_id=
+2026-02-04 09:27:46,924 | INFO | gpu_engine | Frame processed in 71.67 ms
+2026-02-04 09:27:47,104 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:47,104 | INFO | gpu_engine | Payload size (b64 chars): 265904
+2026-02-04 09:27:47,104 | INFO | gpu_engine | Decoded image bytes: 199426
+2026-02-04 09:27:47,129 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:47,138 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:47,138 | INFO | gpu_engine | Frame processed in 34.05 ms
+2026-02-04 09:27:47,369 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:47,369 | INFO | gpu_engine | Payload size (b64 chars): 284512
+2026-02-04 09:27:47,370 | INFO | gpu_engine | Decoded image bytes: 213383
+2026-02-04 09:27:47,396 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:47,405 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:27:47,406 | INFO | gpu_engine | Frame processed in 36.06 ms
+2026-02-04 09:27:47,632 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:47,632 | INFO | gpu_engine | Payload size (b64 chars): 301940
+2026-02-04 09:27:47,632 | INFO | gpu_engine | Decoded image bytes: 226455
+2026-02-04 09:27:47,667 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:47,717 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:47,718 | INFO | gpu_engine | Match → name=Unknown, sim=0.071, cat=unknown, person_id=
+2026-02-04 09:27:47,718 | INFO | gpu_engine | Match → name=Unknown, sim=0.071, cat=unknown, person_id=
+2026-02-04 09:27:47,718 | INFO | gpu_engine | Frame processed in 85.95 ms
+2026-02-04 09:27:47,906 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:47,906 | INFO | gpu_engine | Payload size (b64 chars): 322408
+2026-02-04 09:27:47,906 | INFO | gpu_engine | Decoded image bytes: 241806
+2026-02-04 09:27:47,935 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:47,969 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:47,969 | INFO | gpu_engine | Match → name=Unknown, sim=0.278, cat=unknown, person_id=
+2026-02-04 09:27:47,970 | INFO | gpu_engine | Match → name=Unknown, sim=0.278, cat=unknown, person_id=
+2026-02-04 09:27:47,970 | INFO | gpu_engine | Frame processed in 63.90 ms
+2026-02-04 09:27:48,162 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:48,162 | INFO | gpu_engine | Payload size (b64 chars): 328304
+2026-02-04 09:27:48,162 | INFO | gpu_engine | Decoded image bytes: 246228
+2026-02-04 09:27:48,186 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:48,215 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:48,216 | INFO | gpu_engine | Match → name=Unknown, sim=0.053, cat=unknown, person_id=
+2026-02-04 09:27:48,216 | INFO | gpu_engine | Frame processed in 54.04 ms
+2026-02-04 09:27:48,442 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:48,442 | INFO | gpu_engine | Payload size (b64 chars): 326664
+2026-02-04 09:27:48,442 | INFO | gpu_engine | Decoded image bytes: 244996
+2026-02-04 09:27:48,469 | INFO | gpu_engine | YOLO faces detected: 3
+2026-02-04 09:27:48,520 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:48,520 | INFO | gpu_engine | Match → name=Unknown, sim=0.288, cat=unknown, person_id=
+2026-02-04 09:27:48,520 | INFO | gpu_engine | Match → name=Unknown, sim=0.288, cat=unknown, person_id=
+2026-02-04 09:27:48,521 | INFO | gpu_engine | Match → name=Unknown, sim=0.288, cat=unknown, person_id=
+2026-02-04 09:27:48,521 | INFO | gpu_engine | Frame processed in 78.85 ms
+2026-02-04 09:27:48,694 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:48,694 | INFO | gpu_engine | Payload size (b64 chars): 327800
+2026-02-04 09:27:48,694 | INFO | gpu_engine | Decoded image bytes: 245848
+2026-02-04 09:27:48,723 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:48,753 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:48,753 | INFO | gpu_engine | Match → name=Unknown, sim=0.155, cat=unknown, person_id=
+2026-02-04 09:27:48,753 | INFO | gpu_engine | Match → name=Unknown, sim=0.155, cat=unknown, person_id=
+2026-02-04 09:27:48,753 | INFO | gpu_engine | Frame processed in 59.04 ms
+2026-02-04 09:27:48,965 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:48,965 | INFO | gpu_engine | Payload size (b64 chars): 346228
+2026-02-04 09:27:48,965 | INFO | gpu_engine | Decoded image bytes: 259670
+2026-02-04 09:27:48,991 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:27:49,023 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:49,023 | INFO | gpu_engine | Frame processed in 58.30 ms
+2026-02-04 09:27:49,245 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:49,246 | INFO | gpu_engine | Payload size (b64 chars): 322076
+2026-02-04 09:27:49,246 | INFO | gpu_engine | Decoded image bytes: 241556
+2026-02-04 09:27:49,273 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:49,325 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:49,326 | INFO | gpu_engine | Match → name=Unknown, sim=0.262, cat=unknown, person_id=
+2026-02-04 09:27:49,326 | INFO | gpu_engine | Frame processed in 80.11 ms
+2026-02-04 09:27:49,510 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:49,510 | INFO | gpu_engine | Payload size (b64 chars): 320212
+2026-02-04 09:27:49,510 | INFO | gpu_engine | Decoded image bytes: 240157
+2026-02-04 09:27:49,536 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:49,582 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:49,582 | INFO | gpu_engine | Match → name=Unknown, sim=0.047, cat=unknown, person_id=
+2026-02-04 09:27:49,583 | INFO | gpu_engine | Frame processed in 72.38 ms
+2026-02-04 09:27:49,769 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:49,769 | INFO | gpu_engine | Payload size (b64 chars): 318424
+2026-02-04 09:27:49,770 | INFO | gpu_engine | Decoded image bytes: 238816
+2026-02-04 09:27:49,794 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:49,825 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:49,825 | INFO | gpu_engine | Match → name=Unknown, sim=0.032, cat=unknown, person_id=
+2026-02-04 09:27:49,826 | INFO | gpu_engine | Frame processed in 56.22 ms
+2026-02-04 09:27:50,015 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:50,015 | INFO | gpu_engine | Payload size (b64 chars): 306492
+2026-02-04 09:27:50,015 | INFO | gpu_engine | Decoded image bytes: 229869
+2026-02-04 09:27:50,042 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:50,073 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:50,073 | INFO | gpu_engine | Match → name=Unknown, sim=0.028, cat=unknown, person_id=
+2026-02-04 09:27:50,073 | INFO | gpu_engine | Frame processed in 58.22 ms
+2026-02-04 09:27:50,273 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:50,273 | INFO | gpu_engine | Payload size (b64 chars): 291240
+2026-02-04 09:27:50,273 | INFO | gpu_engine | Decoded image bytes: 218429
+2026-02-04 09:27:50,299 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:50,332 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:50,332 | INFO | gpu_engine | Match → name=Unknown, sim=0.069, cat=unknown, person_id=
+2026-02-04 09:27:50,332 | INFO | gpu_engine | Frame processed in 59.64 ms
+2026-02-04 09:27:50,541 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:50,541 | INFO | gpu_engine | Payload size (b64 chars): 355460
+2026-02-04 09:27:50,541 | INFO | gpu_engine | Decoded image bytes: 266593
+2026-02-04 09:27:50,566 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:50,598 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:50,598 | INFO | gpu_engine | Match → name=Unknown, sim=0.059, cat=unknown, person_id=
+2026-02-04 09:27:50,598 | INFO | gpu_engine | Frame processed in 57.41 ms
+2026-02-04 09:27:50,805 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:50,805 | INFO | gpu_engine | Payload size (b64 chars): 321492
+2026-02-04 09:27:50,805 | INFO | gpu_engine | Decoded image bytes: 241118
+2026-02-04 09:27:50,831 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:50,879 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:50,880 | INFO | gpu_engine | Match → name=Unknown, sim=0.140, cat=unknown, person_id=
+2026-02-04 09:27:50,880 | INFO | gpu_engine | Frame processed in 75.17 ms
+2026-02-04 09:27:51,077 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:51,077 | INFO | gpu_engine | Payload size (b64 chars): 304876
+2026-02-04 09:27:51,078 | INFO | gpu_engine | Decoded image bytes: 228657
+2026-02-04 09:27:51,105 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:51,138 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:51,138 | INFO | gpu_engine | Match → name=Unknown, sim=0.052, cat=unknown, person_id=
+2026-02-04 09:27:51,138 | INFO | gpu_engine | Match → name=Unknown, sim=0.052, cat=unknown, person_id=
+2026-02-04 09:27:51,138 | INFO | gpu_engine | Frame processed in 60.67 ms
+2026-02-04 09:27:51,340 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:51,340 | INFO | gpu_engine | Payload size (b64 chars): 306568
+2026-02-04 09:27:51,340 | INFO | gpu_engine | Decoded image bytes: 229924
+2026-02-04 09:27:51,364 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:51,397 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:51,397 | INFO | gpu_engine | Match → name=Unknown, sim=0.054, cat=unknown, person_id=
+2026-02-04 09:27:51,398 | INFO | gpu_engine | Frame processed in 57.42 ms
+2026-02-04 09:27:51,609 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:51,609 | INFO | gpu_engine | Payload size (b64 chars): 335900
+2026-02-04 09:27:51,609 | INFO | gpu_engine | Decoded image bytes: 251923
+2026-02-04 09:27:51,635 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:51,670 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:51,670 | INFO | gpu_engine | Match → name=Unknown, sim=0.049, cat=unknown, person_id=
+2026-02-04 09:27:51,670 | INFO | gpu_engine | Frame processed in 61.25 ms
+2026-02-04 09:27:51,875 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:51,875 | INFO | gpu_engine | Payload size (b64 chars): 336112
+2026-02-04 09:27:51,875 | INFO | gpu_engine | Decoded image bytes: 252083
+2026-02-04 09:27:51,898 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:51,932 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:51,933 | INFO | gpu_engine | Match → name=Unknown, sim=0.056, cat=unknown, person_id=
+2026-02-04 09:27:51,933 | INFO | gpu_engine | Frame processed in 57.88 ms
+2026-02-04 09:27:52,141 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:52,141 | INFO | gpu_engine | Payload size (b64 chars): 309016
+2026-02-04 09:27:52,141 | INFO | gpu_engine | Decoded image bytes: 231761
+2026-02-04 09:27:52,167 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:52,211 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:52,212 | INFO | gpu_engine | Match → name=Unknown, sim=0.073, cat=unknown, person_id=
+2026-02-04 09:27:52,212 | INFO | gpu_engine | Frame processed in 70.64 ms
+2026-02-04 09:27:52,408 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:52,408 | INFO | gpu_engine | Payload size (b64 chars): 311204
+2026-02-04 09:27:52,408 | INFO | gpu_engine | Decoded image bytes: 233403
+2026-02-04 09:27:52,432 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:52,462 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:52,462 | INFO | gpu_engine | Match → name=Unknown, sim=0.073, cat=unknown, person_id=
+2026-02-04 09:27:52,462 | INFO | gpu_engine | Frame processed in 53.90 ms
+2026-02-04 09:27:52,674 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:52,675 | INFO | gpu_engine | Payload size (b64 chars): 325704
+2026-02-04 09:27:52,675 | INFO | gpu_engine | Decoded image bytes: 244276
+2026-02-04 09:27:52,701 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:52,745 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:52,746 | INFO | gpu_engine | Match → name=Unknown, sim=0.067, cat=unknown, person_id=
+2026-02-04 09:27:52,746 | INFO | gpu_engine | Frame processed in 71.08 ms
+2026-02-04 09:27:52,939 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:52,939 | INFO | gpu_engine | Payload size (b64 chars): 325600
+2026-02-04 09:27:52,939 | INFO | gpu_engine | Decoded image bytes: 244198
+2026-02-04 09:27:52,965 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:53,016 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:53,016 | INFO | gpu_engine | Match → name=Unknown, sim=0.042, cat=unknown, person_id=
+2026-02-04 09:27:53,016 | INFO | gpu_engine | Frame processed in 77.64 ms
+2026-02-04 09:27:53,208 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:53,208 | INFO | gpu_engine | Payload size (b64 chars): 308624
+2026-02-04 09:27:53,209 | INFO | gpu_engine | Decoded image bytes: 231467
+2026-02-04 09:27:53,234 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:53,284 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:53,284 | INFO | gpu_engine | Match → name=Unknown, sim=0.050, cat=unknown, person_id=
+2026-02-04 09:27:53,284 | INFO | gpu_engine | Frame processed in 76.05 ms
+2026-02-04 09:27:53,475 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:53,475 | INFO | gpu_engine | Payload size (b64 chars): 298324
+2026-02-04 09:27:53,475 | INFO | gpu_engine | Decoded image bytes: 223743
+2026-02-04 09:27:53,505 | INFO | gpu_engine | YOLO faces detected: 3
+2026-02-04 09:27:53,554 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:53,554 | INFO | gpu_engine | Match → name=Unknown, sim=0.019, cat=unknown, person_id=
+2026-02-04 09:27:53,554 | INFO | gpu_engine | Match → name=Unknown, sim=0.019, cat=unknown, person_id=
+2026-02-04 09:27:53,554 | INFO | gpu_engine | Frame processed in 79.42 ms
+2026-02-04 09:27:53,737 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:53,737 | INFO | gpu_engine | Payload size (b64 chars): 292244
+2026-02-04 09:27:53,737 | INFO | gpu_engine | Decoded image bytes: 219182
+2026-02-04 09:27:53,761 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:53,800 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:53,801 | INFO | gpu_engine | Match → name=Unknown, sim=0.116, cat=unknown, person_id=
+2026-02-04 09:27:53,801 | INFO | gpu_engine | Match → name=Unknown, sim=0.116, cat=unknown, person_id=
+2026-02-04 09:27:53,801 | INFO | gpu_engine | Frame processed in 64.31 ms
+2026-02-04 09:27:54,012 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:54,012 | INFO | gpu_engine | Payload size (b64 chars): 287004
+2026-02-04 09:27:54,013 | INFO | gpu_engine | Decoded image bytes: 215251
+2026-02-04 09:27:54,039 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:54,072 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:54,072 | INFO | gpu_engine | Match → name=Unknown, sim=0.024, cat=unknown, person_id=
+2026-02-04 09:27:54,072 | INFO | gpu_engine | Frame processed in 59.67 ms
+2026-02-04 09:27:54,273 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:54,273 | INFO | gpu_engine | Payload size (b64 chars): 279468
+2026-02-04 09:27:54,273 | INFO | gpu_engine | Decoded image bytes: 209599
+2026-02-04 09:27:54,297 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:54,330 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:54,330 | INFO | gpu_engine | Match → name=Unknown, sim=0.109, cat=unknown, person_id=
+2026-02-04 09:27:54,330 | INFO | gpu_engine | Frame processed in 57.48 ms
+2026-02-04 09:27:54,537 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:54,537 | INFO | gpu_engine | Payload size (b64 chars): 292904
+2026-02-04 09:27:54,537 | INFO | gpu_engine | Decoded image bytes: 219676
+2026-02-04 09:27:54,561 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:54,593 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:54,593 | INFO | gpu_engine | Match → name=Unknown, sim=0.170, cat=unknown, person_id=
+2026-02-04 09:27:54,594 | INFO | gpu_engine | Frame processed in 56.30 ms
+2026-02-04 09:27:54,804 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:54,804 | INFO | gpu_engine | Payload size (b64 chars): 305648
+2026-02-04 09:27:54,805 | INFO | gpu_engine | Decoded image bytes: 229236
+2026-02-04 09:27:54,828 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:54,887 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:54,887 | INFO | gpu_engine | Match → name=Unknown, sim=0.113, cat=unknown, person_id=
+2026-02-04 09:27:54,887 | INFO | gpu_engine | Frame processed in 82.74 ms
+2026-02-04 09:27:55,074 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:55,074 | INFO | gpu_engine | Payload size (b64 chars): 295224
+2026-02-04 09:27:55,074 | INFO | gpu_engine | Decoded image bytes: 221418
+2026-02-04 09:27:55,099 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:55,146 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:55,146 | INFO | gpu_engine | Match → name=Unknown, sim=0.071, cat=unknown, person_id=
+2026-02-04 09:27:55,146 | INFO | gpu_engine | Frame processed in 72.53 ms
+2026-02-04 09:27:55,336 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:55,336 | INFO | gpu_engine | Payload size (b64 chars): 294216
+2026-02-04 09:27:55,336 | INFO | gpu_engine | Decoded image bytes: 220662
+2026-02-04 09:27:55,365 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:55,425 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:55,425 | INFO | gpu_engine | Match → name=Unknown, sim=0.053, cat=unknown, person_id=
+2026-02-04 09:27:55,426 | INFO | gpu_engine | Frame processed in 89.47 ms
+2026-02-04 09:27:55,603 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:55,603 | INFO | gpu_engine | Payload size (b64 chars): 303448
+2026-02-04 09:27:55,603 | INFO | gpu_engine | Decoded image bytes: 227585
+2026-02-04 09:27:55,632 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:55,693 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:55,694 | INFO | gpu_engine | Match → name=Unknown, sim=0.066, cat=unknown, person_id=
+2026-02-04 09:27:55,694 | INFO | gpu_engine | Frame processed in 91.18 ms
+2026-02-04 09:27:55,870 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:55,870 | INFO | gpu_engine | Payload size (b64 chars): 300272
+2026-02-04 09:27:55,871 | INFO | gpu_engine | Decoded image bytes: 225202
+2026-02-04 09:27:55,898 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:55,962 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:55,963 | INFO | gpu_engine | Match → name=Unknown, sim=0.106, cat=unknown, person_id=
+2026-02-04 09:27:55,963 | INFO | gpu_engine | Frame processed in 92.71 ms
+2026-02-04 09:27:56,135 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:56,136 | INFO | gpu_engine | Payload size (b64 chars): 314560
+2026-02-04 09:27:56,136 | INFO | gpu_engine | Decoded image bytes: 235920
+2026-02-04 09:27:56,161 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:56,194 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:56,195 | INFO | gpu_engine | Match → name=Unknown, sim=0.068, cat=unknown, person_id=
+2026-02-04 09:27:56,195 | INFO | gpu_engine | Frame processed in 59.44 ms
+2026-02-04 09:27:56,401 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:56,401 | INFO | gpu_engine | Payload size (b64 chars): 316636
+2026-02-04 09:27:56,401 | INFO | gpu_engine | Decoded image bytes: 237477
+2026-02-04 09:27:56,427 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:56,466 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:56,467 | INFO | gpu_engine | Match → name=Unknown, sim=0.061, cat=unknown, person_id=
+2026-02-04 09:27:56,467 | INFO | gpu_engine | Frame processed in 65.70 ms
+2026-02-04 09:27:56,678 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:56,678 | INFO | gpu_engine | Payload size (b64 chars): 294848
+2026-02-04 09:27:56,678 | INFO | gpu_engine | Decoded image bytes: 221136
+2026-02-04 09:27:56,701 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:56,735 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:56,735 | INFO | gpu_engine | Match → name=Unknown, sim=0.068, cat=unknown, person_id=
+2026-02-04 09:27:56,735 | INFO | gpu_engine | Match → name=Unknown, sim=0.068, cat=unknown, person_id=
+2026-02-04 09:27:56,735 | INFO | gpu_engine | Frame processed in 57.36 ms
+2026-02-04 09:27:56,934 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:56,934 | INFO | gpu_engine | Payload size (b64 chars): 282236
+2026-02-04 09:27:56,934 | INFO | gpu_engine | Decoded image bytes: 211676
+2026-02-04 09:27:56,960 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:56,992 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:56,992 | INFO | gpu_engine | Match → name=Unknown, sim=0.061, cat=unknown, person_id=
+2026-02-04 09:27:56,992 | INFO | gpu_engine | Match → name=Unknown, sim=0.061, cat=unknown, person_id=
+2026-02-04 09:27:56,993 | INFO | gpu_engine | Frame processed in 58.86 ms
+2026-02-04 09:27:57,206 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:57,206 | INFO | gpu_engine | Payload size (b64 chars): 270144
+2026-02-04 09:27:57,206 | INFO | gpu_engine | Decoded image bytes: 202607
+2026-02-04 09:27:57,231 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:57,265 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:57,265 | INFO | gpu_engine | Match → name=Unknown, sim=0.082, cat=unknown, person_id=
+2026-02-04 09:27:57,265 | INFO | gpu_engine | Frame processed in 59.16 ms
+2026-02-04 09:27:57,477 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:57,477 | INFO | gpu_engine | Payload size (b64 chars): 276512
+2026-02-04 09:27:57,477 | INFO | gpu_engine | Decoded image bytes: 207383
+2026-02-04 09:27:57,503 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 09:27:57,532 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:57,532 | INFO | gpu_engine | Match → name=Unknown, sim=0.081, cat=unknown, person_id=
+2026-02-04 09:27:57,532 | INFO | gpu_engine | Match → name=Unknown, sim=0.081, cat=unknown, person_id=
+2026-02-04 09:27:57,533 | INFO | gpu_engine | Frame processed in 55.28 ms
+2026-02-04 09:27:57,739 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:57,740 | INFO | gpu_engine | Payload size (b64 chars): 263308
+2026-02-04 09:27:57,740 | INFO | gpu_engine | Decoded image bytes: 197481
+2026-02-04 09:27:57,763 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:57,795 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:57,795 | INFO | gpu_engine | Match → name=Naveen, sim=0.374, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:27:57,795 | INFO | gpu_engine | Frame processed in 55.83 ms
+2026-02-04 09:27:57,999 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:57,999 | INFO | gpu_engine | Payload size (b64 chars): 272372
+2026-02-04 09:27:57,999 | INFO | gpu_engine | Decoded image bytes: 204279
+2026-02-04 09:27:58,022 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:58,072 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:58,072 | INFO | gpu_engine | Match → name=Unknown, sim=0.122, cat=unknown, person_id=
+2026-02-04 09:27:58,072 | INFO | gpu_engine | Frame processed in 73.73 ms
+2026-02-04 09:27:58,267 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:58,268 | INFO | gpu_engine | Payload size (b64 chars): 279016
+2026-02-04 09:27:58,268 | INFO | gpu_engine | Decoded image bytes: 209262
+2026-02-04 09:27:58,291 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:58,322 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:58,323 | INFO | gpu_engine | Match → name=Unknown, sim=0.037, cat=unknown, person_id=
+2026-02-04 09:27:58,323 | INFO | gpu_engine | Frame processed in 55.23 ms
+2026-02-04 09:27:58,531 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:58,531 | INFO | gpu_engine | Payload size (b64 chars): 291036
+2026-02-04 09:27:58,531 | INFO | gpu_engine | Decoded image bytes: 218277
+2026-02-04 09:27:58,557 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:58,589 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:58,589 | INFO | gpu_engine | Match → name=Unknown, sim=0.070, cat=unknown, person_id=
+2026-02-04 09:27:58,589 | INFO | gpu_engine | Frame processed in 58.58 ms
+2026-02-04 09:27:58,800 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:58,800 | INFO | gpu_engine | Payload size (b64 chars): 278364
+2026-02-04 09:27:58,800 | INFO | gpu_engine | Decoded image bytes: 208771
+2026-02-04 09:27:58,827 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:58,862 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:58,862 | INFO | gpu_engine | Match → name=Unknown, sim=0.057, cat=unknown, person_id=
+2026-02-04 09:27:58,862 | INFO | gpu_engine | Frame processed in 61.98 ms
+2026-02-04 09:27:59,068 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:59,068 | INFO | gpu_engine | Payload size (b64 chars): 291584
+2026-02-04 09:27:59,069 | INFO | gpu_engine | Decoded image bytes: 218688
+2026-02-04 09:27:59,092 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:59,138 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:59,138 | INFO | gpu_engine | Match → name=Unknown, sim=0.079, cat=unknown, person_id=
+2026-02-04 09:27:59,139 | INFO | gpu_engine | Frame processed in 70.14 ms
+2026-02-04 09:27:59,333 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:59,333 | INFO | gpu_engine | Payload size (b64 chars): 275160
+2026-02-04 09:27:59,333 | INFO | gpu_engine | Decoded image bytes: 206370
+2026-02-04 09:27:59,356 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:59,396 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:59,396 | INFO | gpu_engine | Match → name=Unknown, sim=0.098, cat=unknown, person_id=
+2026-02-04 09:27:59,396 | INFO | gpu_engine | Frame processed in 63.13 ms
+2026-02-04 09:27:59,599 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:59,599 | INFO | gpu_engine | Payload size (b64 chars): 275260
+2026-02-04 09:27:59,599 | INFO | gpu_engine | Decoded image bytes: 206443
+2026-02-04 09:27:59,623 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:59,658 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:59,658 | INFO | gpu_engine | Match → name=Unknown, sim=0.110, cat=unknown, person_id=
+2026-02-04 09:27:59,658 | INFO | gpu_engine | Frame processed in 58.65 ms
+2026-02-04 09:27:59,868 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:27:59,868 | INFO | gpu_engine | Payload size (b64 chars): 279840
+2026-02-04 09:27:59,868 | INFO | gpu_engine | Decoded image bytes: 209879
+2026-02-04 09:27:59,894 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:27:59,929 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:27:59,929 | INFO | gpu_engine | Match → name=Unknown, sim=0.132, cat=unknown, person_id=
+2026-02-04 09:27:59,929 | INFO | gpu_engine | Frame processed in 61.37 ms
+2026-02-04 09:28:00,253 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:00,253 | INFO | gpu_engine | Payload size (b64 chars): 285768
+2026-02-04 09:28:00,254 | INFO | gpu_engine | Decoded image bytes: 214324
+2026-02-04 09:28:00,292 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:00,376 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:00,376 | INFO | gpu_engine | Match → name=Unknown, sim=0.020, cat=unknown, person_id=
+2026-02-04 09:28:00,376 | INFO | gpu_engine | Frame processed in 123.19 ms
+2026-02-04 09:28:39,139 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:39,139 | INFO | gpu_engine | Payload size (b64 chars): 274364
+2026-02-04 09:28:39,140 | INFO | gpu_engine | Decoded image bytes: 205772
+2026-02-04 09:28:39,171 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:39,183 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:39,183 | INFO | gpu_engine | Frame processed in 43.90 ms
+2026-02-04 09:28:39,402 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:39,402 | INFO | gpu_engine | Payload size (b64 chars): 269312
+2026-02-04 09:28:39,402 | INFO | gpu_engine | Decoded image bytes: 201983
+2026-02-04 09:28:39,433 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:39,445 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:39,445 | INFO | gpu_engine | Frame processed in 42.90 ms
+2026-02-04 09:28:39,677 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:39,677 | INFO | gpu_engine | Payload size (b64 chars): 268740
+2026-02-04 09:28:39,677 | INFO | gpu_engine | Decoded image bytes: 201554
+2026-02-04 09:28:39,707 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:39,717 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:39,717 | INFO | gpu_engine | Frame processed in 40.46 ms
+2026-02-04 09:28:39,935 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:39,935 | INFO | gpu_engine | Payload size (b64 chars): 218876
+2026-02-04 09:28:39,935 | INFO | gpu_engine | Decoded image bytes: 164156
+2026-02-04 09:28:39,966 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:39,978 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:39,978 | INFO | gpu_engine | Frame processed in 42.87 ms
+2026-02-04 09:28:40,204 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:40,205 | INFO | gpu_engine | Payload size (b64 chars): 260956
+2026-02-04 09:28:40,205 | INFO | gpu_engine | Decoded image bytes: 195716
+2026-02-04 09:28:40,235 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:40,247 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:40,247 | INFO | gpu_engine | Frame processed in 42.80 ms
+2026-02-04 09:28:40,470 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:40,470 | INFO | gpu_engine | Payload size (b64 chars): 188684
+2026-02-04 09:28:40,470 | INFO | gpu_engine | Decoded image bytes: 141513
+2026-02-04 09:28:40,506 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:40,520 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:40,520 | INFO | gpu_engine | Frame processed in 49.93 ms
+2026-02-04 09:28:40,735 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:40,735 | INFO | gpu_engine | Payload size (b64 chars): 243336
+2026-02-04 09:28:40,735 | INFO | gpu_engine | Decoded image bytes: 182501
+2026-02-04 09:28:40,767 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:40,779 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:40,779 | INFO | gpu_engine | Frame processed in 44.34 ms
+2026-02-04 09:28:41,004 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:41,004 | INFO | gpu_engine | Payload size (b64 chars): 269936
+2026-02-04 09:28:41,004 | INFO | gpu_engine | Decoded image bytes: 202452
+2026-02-04 09:28:41,035 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:41,048 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:41,048 | INFO | gpu_engine | Frame processed in 44.08 ms
+2026-02-04 09:28:41,269 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:41,269 | INFO | gpu_engine | Payload size (b64 chars): 254824
+2026-02-04 09:28:41,269 | INFO | gpu_engine | Decoded image bytes: 191117
+2026-02-04 09:28:41,299 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:41,312 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:41,312 | INFO | gpu_engine | Frame processed in 43.43 ms
+2026-02-04 09:28:41,535 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:41,535 | INFO | gpu_engine | Payload size (b64 chars): 182496
+2026-02-04 09:28:41,535 | INFO | gpu_engine | Decoded image bytes: 136872
+2026-02-04 09:28:41,565 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:41,579 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:41,579 | INFO | gpu_engine | Frame processed in 44.26 ms
+2026-02-04 09:28:41,802 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:41,802 | INFO | gpu_engine | Payload size (b64 chars): 243752
+2026-02-04 09:28:41,802 | INFO | gpu_engine | Decoded image bytes: 182812
+2026-02-04 09:28:41,833 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:41,845 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:41,845 | INFO | gpu_engine | Frame processed in 43.48 ms
+2026-02-04 09:28:42,071 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:42,071 | INFO | gpu_engine | Payload size (b64 chars): 291336
+2026-02-04 09:28:42,071 | INFO | gpu_engine | Decoded image bytes: 218501
+2026-02-04 09:28:42,101 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:42,112 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:42,113 | INFO | gpu_engine | Frame processed in 41.73 ms
+2026-02-04 09:28:42,335 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:42,335 | INFO | gpu_engine | Payload size (b64 chars): 263684
+2026-02-04 09:28:42,336 | INFO | gpu_engine | Decoded image bytes: 197762
+2026-02-04 09:28:42,365 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:42,378 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:42,378 | INFO | gpu_engine | Frame processed in 42.95 ms
+2026-02-04 09:28:42,603 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:42,603 | INFO | gpu_engine | Payload size (b64 chars): 227148
+2026-02-04 09:28:42,603 | INFO | gpu_engine | Decoded image bytes: 170360
+2026-02-04 09:28:42,634 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:42,646 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:42,646 | INFO | gpu_engine | Frame processed in 42.88 ms
+2026-02-04 09:28:42,871 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:42,871 | INFO | gpu_engine | Payload size (b64 chars): 273720
+2026-02-04 09:28:42,871 | INFO | gpu_engine | Decoded image bytes: 205290
+2026-02-04 09:28:42,903 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:42,914 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:42,914 | INFO | gpu_engine | Frame processed in 43.16 ms
+2026-02-04 09:28:43,144 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:43,144 | INFO | gpu_engine | Payload size (b64 chars): 255056
+2026-02-04 09:28:43,144 | INFO | gpu_engine | Decoded image bytes: 191292
+2026-02-04 09:28:43,175 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:43,187 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:43,187 | INFO | gpu_engine | Frame processed in 43.17 ms
+2026-02-04 09:28:43,400 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:43,400 | INFO | gpu_engine | Payload size (b64 chars): 256116
+2026-02-04 09:28:43,400 | INFO | gpu_engine | Decoded image bytes: 192087
+2026-02-04 09:28:43,428 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:28:43,439 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:28:43,440 | INFO | gpu_engine | Frame processed in 39.31 ms
+2026-02-04 09:28:43,673 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:43,673 | INFO | gpu_engine | Payload size (b64 chars): 293780
+2026-02-04 09:28:43,673 | INFO | gpu_engine | Decoded image bytes: 220334
+2026-02-04 09:28:43,703 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:43,752 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:43,753 | INFO | gpu_engine | Match → name=Naveen, sim=0.364, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:43,754 | INFO | gpu_engine | Frame processed in 80.88 ms
+2026-02-04 09:28:43,932 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:43,932 | INFO | gpu_engine | Payload size (b64 chars): 320416
+2026-02-04 09:28:43,932 | INFO | gpu_engine | Decoded image bytes: 240311
+2026-02-04 09:28:43,963 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:44,031 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:44,032 | INFO | gpu_engine | Match → name=Unknown, sim=0.227, cat=unknown, person_id=
+2026-02-04 09:28:44,032 | INFO | gpu_engine | Frame processed in 100.18 ms
+2026-02-04 09:28:44,206 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:44,207 | INFO | gpu_engine | Payload size (b64 chars): 285304
+2026-02-04 09:28:44,207 | INFO | gpu_engine | Decoded image bytes: 213978
+2026-02-04 09:28:44,238 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:44,309 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:44,309 | INFO | gpu_engine | Match → name=Naveen, sim=0.515, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:44,310 | INFO | gpu_engine | Frame processed in 102.97 ms
+2026-02-04 09:28:44,469 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:44,469 | INFO | gpu_engine | Payload size (b64 chars): 212560
+2026-02-04 09:28:44,469 | INFO | gpu_engine | Decoded image bytes: 159418
+2026-02-04 09:28:44,497 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:44,574 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:44,574 | INFO | gpu_engine | Match → name=Naveen, sim=0.455, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:44,574 | INFO | gpu_engine | Frame processed in 105.17 ms
+2026-02-04 09:28:44,732 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:44,732 | INFO | gpu_engine | Payload size (b64 chars): 251932
+2026-02-04 09:28:44,732 | INFO | gpu_engine | Decoded image bytes: 188948
+2026-02-04 09:28:44,763 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:44,829 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:44,830 | INFO | gpu_engine | Match → name=Naveen, sim=0.462, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:44,830 | INFO | gpu_engine | Frame processed in 97.64 ms
+2026-02-04 09:28:45,006 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:45,006 | INFO | gpu_engine | Payload size (b64 chars): 262680
+2026-02-04 09:28:45,006 | INFO | gpu_engine | Decoded image bytes: 197008
+2026-02-04 09:28:45,034 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:45,100 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:45,100 | INFO | gpu_engine | Match → name=Naveen, sim=0.460, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:45,101 | INFO | gpu_engine | Frame processed in 94.66 ms
+2026-02-04 09:28:45,277 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:45,277 | INFO | gpu_engine | Payload size (b64 chars): 251800
+2026-02-04 09:28:45,278 | INFO | gpu_engine | Decoded image bytes: 188848
+2026-02-04 09:28:45,310 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:45,391 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:45,392 | INFO | gpu_engine | Match → name=Naveen, sim=0.386, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:45,392 | INFO | gpu_engine | Frame processed in 114.46 ms
+2026-02-04 09:28:45,539 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:45,539 | INFO | gpu_engine | Payload size (b64 chars): 263852
+2026-02-04 09:28:45,539 | INFO | gpu_engine | Decoded image bytes: 197888
+2026-02-04 09:28:45,572 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:45,626 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:45,627 | INFO | gpu_engine | Match → name=Unknown, sim=0.062, cat=unknown, person_id=
+2026-02-04 09:28:45,627 | INFO | gpu_engine | Frame processed in 88.20 ms
+2026-02-04 09:28:45,801 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:45,801 | INFO | gpu_engine | Payload size (b64 chars): 267900
+2026-02-04 09:28:45,801 | INFO | gpu_engine | Decoded image bytes: 200925
+2026-02-04 09:28:45,835 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:45,907 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:45,907 | INFO | gpu_engine | Match → name=Unknown, sim=0.082, cat=unknown, person_id=
+2026-02-04 09:28:45,907 | INFO | gpu_engine | Frame processed in 106.01 ms
+2026-02-04 09:28:46,067 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:46,067 | INFO | gpu_engine | Payload size (b64 chars): 259920
+2026-02-04 09:28:46,067 | INFO | gpu_engine | Decoded image bytes: 194938
+2026-02-04 09:28:46,098 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:46,162 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:46,163 | INFO | gpu_engine | Match → name=Unknown, sim=0.214, cat=unknown, person_id=
+2026-02-04 09:28:46,163 | INFO | gpu_engine | Frame processed in 96.46 ms
+2026-02-04 09:28:46,337 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:46,337 | INFO | gpu_engine | Payload size (b64 chars): 260716
+2026-02-04 09:28:46,337 | INFO | gpu_engine | Decoded image bytes: 195535
+2026-02-04 09:28:46,369 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:46,453 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:46,454 | INFO | gpu_engine | Match → name=Naveen, sim=0.382, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:46,454 | INFO | gpu_engine | Frame processed in 116.86 ms
+2026-02-04 09:28:46,602 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:46,602 | INFO | gpu_engine | Payload size (b64 chars): 256060
+2026-02-04 09:28:46,602 | INFO | gpu_engine | Decoded image bytes: 192045
+2026-02-04 09:28:46,639 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:46,728 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:46,729 | INFO | gpu_engine | Match → name=Naveen, sim=0.419, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:46,729 | INFO | gpu_engine | Frame processed in 127.16 ms
+2026-02-04 09:28:46,864 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:46,865 | INFO | gpu_engine | Payload size (b64 chars): 263620
+2026-02-04 09:28:46,865 | INFO | gpu_engine | Decoded image bytes: 197713
+2026-02-04 09:28:46,901 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:46,965 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:46,966 | INFO | gpu_engine | Match → name=Unknown, sim=0.132, cat=unknown, person_id=
+2026-02-04 09:28:46,966 | INFO | gpu_engine | Frame processed in 101.15 ms
+2026-02-04 09:28:47,131 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:28:47,131 | INFO | gpu_engine | Payload size (b64 chars): 260272
+2026-02-04 09:28:47,131 | INFO | gpu_engine | Decoded image bytes: 195204
+2026-02-04 09:28:47,163 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:28:47,226 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:28:47,226 | INFO | gpu_engine | Match → name=Naveen, sim=0.496, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:28:47,226 | INFO | gpu_engine | Frame processed in 95.27 ms
+2026-02-04 09:29:26,428 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:26,429 | INFO | gpu_engine | Payload size (b64 chars): 185972
+2026-02-04 09:29:26,429 | INFO | gpu_engine | Decoded image bytes: 139478
+2026-02-04 09:29:26,467 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 09:29:26,482 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 09:29:26,482 | INFO | gpu_engine | Frame processed in 53.36 ms
+2026-02-04 09:29:26,699 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:26,699 | INFO | gpu_engine | Payload size (b64 chars): 246644
+2026-02-04 09:29:26,699 | INFO | gpu_engine | Decoded image bytes: 184983
+2026-02-04 09:29:26,733 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:26,807 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:26,808 | INFO | gpu_engine | Match → name=Naveen, sim=0.488, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:26,808 | INFO | gpu_engine | Frame processed in 109.31 ms
+2026-02-04 09:29:26,960 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:26,960 | INFO | gpu_engine | Payload size (b64 chars): 251172
+2026-02-04 09:29:26,961 | INFO | gpu_engine | Decoded image bytes: 188377
+2026-02-04 09:29:26,997 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:27,044 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:27,044 | INFO | gpu_engine | Match → name=Naveen, sim=0.525, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:27,046 | INFO | gpu_engine | Frame processed in 85.45 ms
+2026-02-04 09:29:27,228 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:27,229 | INFO | gpu_engine | Payload size (b64 chars): 279524
+2026-02-04 09:29:27,229 | INFO | gpu_engine | Decoded image bytes: 209643
+2026-02-04 09:29:27,253 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:27,301 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:27,301 | INFO | gpu_engine | Match → name=Naveen, sim=0.568, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:27,301 | INFO | gpu_engine | Frame processed in 72.38 ms
+2026-02-04 09:29:27,490 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:27,490 | INFO | gpu_engine | Payload size (b64 chars): 217288
+2026-02-04 09:29:27,490 | INFO | gpu_engine | Decoded image bytes: 162964
+2026-02-04 09:29:27,514 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:27,545 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:27,545 | INFO | gpu_engine | Match → name=Naveen, sim=0.617, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:27,545 | INFO | gpu_engine | Frame processed in 55.21 ms
+2026-02-04 09:29:27,756 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:27,756 | INFO | gpu_engine | Payload size (b64 chars): 238676
+2026-02-04 09:29:27,756 | INFO | gpu_engine | Decoded image bytes: 179006
+2026-02-04 09:29:27,781 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:27,824 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:27,826 | INFO | gpu_engine | Match → name=Naveen, sim=0.518, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:27,826 | INFO | gpu_engine | Frame processed in 69.97 ms
+2026-02-04 09:29:28,024 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:28,025 | INFO | gpu_engine | Payload size (b64 chars): 221436
+2026-02-04 09:29:28,025 | INFO | gpu_engine | Decoded image bytes: 166077
+2026-02-04 09:29:28,050 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:28,081 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:28,081 | INFO | gpu_engine | Match → name=Naveen, sim=0.547, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:28,081 | INFO | gpu_engine | Frame processed in 56.71 ms
+2026-02-04 09:29:28,291 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:28,291 | INFO | gpu_engine | Payload size (b64 chars): 239176
+2026-02-04 09:29:28,291 | INFO | gpu_engine | Decoded image bytes: 179382
+2026-02-04 09:29:28,315 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:28,345 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:28,345 | INFO | gpu_engine | Match → name=Naveen, sim=0.491, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:28,345 | INFO | gpu_engine | Frame processed in 54.56 ms
+2026-02-04 09:29:28,556 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:28,556 | INFO | gpu_engine | Payload size (b64 chars): 241400
+2026-02-04 09:29:28,557 | INFO | gpu_engine | Decoded image bytes: 181050
+2026-02-04 09:29:28,583 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:28,629 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:28,629 | INFO | gpu_engine | Match → name=Naveen, sim=0.536, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:28,630 | INFO | gpu_engine | Frame processed in 73.06 ms
+2026-02-04 09:29:28,823 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:28,823 | INFO | gpu_engine | Payload size (b64 chars): 242192
+2026-02-04 09:29:28,823 | INFO | gpu_engine | Decoded image bytes: 181643
+2026-02-04 09:29:28,847 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:28,893 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:28,893 | INFO | gpu_engine | Match → name=Naveen, sim=0.539, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:28,893 | INFO | gpu_engine | Frame processed in 70.53 ms
+2026-02-04 09:29:29,121 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:29,121 | INFO | gpu_engine | Payload size (b64 chars): 247228
+2026-02-04 09:29:29,121 | INFO | gpu_engine | Decoded image bytes: 185420
+2026-02-04 09:29:29,144 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:29,190 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:29,190 | INFO | gpu_engine | Match → name=Naveen, sim=0.521, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:29,190 | INFO | gpu_engine | Frame processed in 69.41 ms
+2026-02-04 09:29:29,388 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:29,388 | INFO | gpu_engine | Payload size (b64 chars): 235232
+2026-02-04 09:29:29,388 | INFO | gpu_engine | Decoded image bytes: 176423
+2026-02-04 09:29:29,411 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:29,455 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:29,455 | INFO | gpu_engine | Match → name=Naveen, sim=0.532, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:29,455 | INFO | gpu_engine | Frame processed in 66.64 ms
+2026-02-04 09:29:29,660 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:29,660 | INFO | gpu_engine | Payload size (b64 chars): 310012
+2026-02-04 09:29:29,660 | INFO | gpu_engine | Decoded image bytes: 232509
+2026-02-04 09:29:29,684 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:29,717 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:29,718 | INFO | gpu_engine | Match → name=Naveen, sim=0.480, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:29,718 | INFO | gpu_engine | Frame processed in 57.71 ms
+2026-02-04 09:29:29,920 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:29,920 | INFO | gpu_engine | Payload size (b64 chars): 306636
+2026-02-04 09:29:29,920 | INFO | gpu_engine | Decoded image bytes: 229975
+2026-02-04 09:29:29,946 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:29,992 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:29,993 | INFO | gpu_engine | Match → name=Naveen, sim=0.506, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:29,993 | INFO | gpu_engine | Frame processed in 72.50 ms
+2026-02-04 09:29:30,255 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:30,255 | INFO | gpu_engine | Payload size (b64 chars): 306300
+2026-02-04 09:29:30,255 | INFO | gpu_engine | Decoded image bytes: 229723
+2026-02-04 09:29:30,284 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:30,323 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:30,323 | INFO | gpu_engine | Match → name=Naveen, sim=0.542, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:30,323 | INFO | gpu_engine | Frame processed in 67.80 ms
+2026-02-04 09:29:30,525 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:30,525 | INFO | gpu_engine | Payload size (b64 chars): 316928
+2026-02-04 09:29:30,526 | INFO | gpu_engine | Decoded image bytes: 237696
+2026-02-04 09:29:30,551 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:30,603 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:30,604 | INFO | gpu_engine | Match → name=Naveen, sim=0.502, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:30,604 | INFO | gpu_engine | Frame processed in 78.31 ms
+2026-02-04 09:29:30,768 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:30,768 | INFO | gpu_engine | Payload size (b64 chars): 320036
+2026-02-04 09:29:30,769 | INFO | gpu_engine | Decoded image bytes: 240026
+2026-02-04 09:29:30,794 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:30,826 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:30,827 | INFO | gpu_engine | Match → name=Naveen, sim=0.456, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:30,827 | INFO | gpu_engine | Frame processed in 58.47 ms
+2026-02-04 09:29:31,041 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:31,041 | INFO | gpu_engine | Payload size (b64 chars): 336820
+2026-02-04 09:29:31,041 | INFO | gpu_engine | Decoded image bytes: 252615
+2026-02-04 09:29:31,067 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:31,113 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:31,113 | INFO | gpu_engine | Match → name=Naveen, sim=0.426, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:31,113 | INFO | gpu_engine | Frame processed in 72.37 ms
+2026-02-04 09:29:31,306 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:31,306 | INFO | gpu_engine | Payload size (b64 chars): 368072
+2026-02-04 09:29:31,307 | INFO | gpu_engine | Decoded image bytes: 276053
+2026-02-04 09:29:31,332 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:31,368 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:31,368 | INFO | gpu_engine | Match → name=Naveen, sim=0.456, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:31,368 | INFO | gpu_engine | Frame processed in 61.67 ms
+2026-02-04 09:29:31,582 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:31,582 | INFO | gpu_engine | Payload size (b64 chars): 364176
+2026-02-04 09:29:31,582 | INFO | gpu_engine | Decoded image bytes: 273132
+2026-02-04 09:29:31,608 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:31,640 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:31,640 | INFO | gpu_engine | Match → name=Naveen, sim=0.475, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:31,641 | INFO | gpu_engine | Frame processed in 58.54 ms
+2026-02-04 09:29:31,846 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:31,846 | INFO | gpu_engine | Payload size (b64 chars): 355388
+2026-02-04 09:29:31,846 | INFO | gpu_engine | Decoded image bytes: 266540
+2026-02-04 09:29:31,879 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:31,919 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:31,919 | INFO | gpu_engine | Match → name=Naveen, sim=0.466, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:31,920 | INFO | gpu_engine | Frame processed in 73.85 ms
+2026-02-04 09:29:32,106 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:32,106 | INFO | gpu_engine | Payload size (b64 chars): 337344
+2026-02-04 09:29:32,106 | INFO | gpu_engine | Decoded image bytes: 253007
+2026-02-04 09:29:32,131 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:32,163 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:32,163 | INFO | gpu_engine | Match → name=Naveen, sim=0.502, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:32,163 | INFO | gpu_engine | Frame processed in 57.60 ms
+2026-02-04 09:29:32,387 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:32,387 | INFO | gpu_engine | Payload size (b64 chars): 242892
+2026-02-04 09:29:32,387 | INFO | gpu_engine | Decoded image bytes: 182168
+2026-02-04 09:29:32,411 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:32,456 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:32,456 | INFO | gpu_engine | Match → name=Naveen, sim=0.526, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:32,457 | INFO | gpu_engine | Frame processed in 69.47 ms
+2026-02-04 09:29:32,635 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:32,635 | INFO | gpu_engine | Payload size (b64 chars): 266436
+2026-02-04 09:29:32,636 | INFO | gpu_engine | Decoded image bytes: 199827
+2026-02-04 09:29:32,660 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:32,689 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:32,689 | INFO | gpu_engine | Match → name=Naveen, sim=0.505, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:32,689 | INFO | gpu_engine | Frame processed in 54.00 ms
+2026-02-04 09:29:32,903 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:32,903 | INFO | gpu_engine | Payload size (b64 chars): 256920
+2026-02-04 09:29:32,904 | INFO | gpu_engine | Decoded image bytes: 192689
+2026-02-04 09:29:32,928 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:32,975 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:32,975 | INFO | gpu_engine | Match → name=Naveen, sim=0.524, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:32,975 | INFO | gpu_engine | Frame processed in 71.68 ms
+2026-02-04 09:29:33,171 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:33,171 | INFO | gpu_engine | Payload size (b64 chars): 247852
+2026-02-04 09:29:33,172 | INFO | gpu_engine | Decoded image bytes: 185887
+2026-02-04 09:29:33,196 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:33,234 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:33,234 | INFO | gpu_engine | Match → name=Naveen, sim=0.531, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:33,235 | INFO | gpu_engine | Frame processed in 63.06 ms
+2026-02-04 09:29:33,439 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:33,439 | INFO | gpu_engine | Payload size (b64 chars): 251628
+2026-02-04 09:29:33,439 | INFO | gpu_engine | Decoded image bytes: 188720
+2026-02-04 09:29:33,464 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:33,512 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:33,512 | INFO | gpu_engine | Match → name=Naveen, sim=0.549, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:33,512 | INFO | gpu_engine | Frame processed in 73.13 ms
+2026-02-04 09:29:33,707 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:33,708 | INFO | gpu_engine | Payload size (b64 chars): 250312
+2026-02-04 09:29:33,708 | INFO | gpu_engine | Decoded image bytes: 187732
+2026-02-04 09:29:33,735 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:33,767 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:33,768 | INFO | gpu_engine | Match → name=Naveen, sim=0.546, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:33,768 | INFO | gpu_engine | Frame processed in 60.00 ms
+2026-02-04 09:29:33,971 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:33,971 | INFO | gpu_engine | Payload size (b64 chars): 253216
+2026-02-04 09:29:33,971 | INFO | gpu_engine | Decoded image bytes: 189912
+2026-02-04 09:29:34,000 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:34,036 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:34,037 | INFO | gpu_engine | Match → name=Naveen, sim=0.570, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:34,037 | INFO | gpu_engine | Frame processed in 65.60 ms
+2026-02-04 09:29:34,235 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:34,235 | INFO | gpu_engine | Payload size (b64 chars): 252984
+2026-02-04 09:29:34,236 | INFO | gpu_engine | Decoded image bytes: 189737
+2026-02-04 09:29:34,263 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:34,295 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:34,295 | INFO | gpu_engine | Match → name=Naveen, sim=0.554, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:34,296 | INFO | gpu_engine | Frame processed in 60.23 ms
+2026-02-04 09:29:34,506 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:34,506 | INFO | gpu_engine | Payload size (b64 chars): 252332
+2026-02-04 09:29:34,506 | INFO | gpu_engine | Decoded image bytes: 189249
+2026-02-04 09:29:34,533 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:34,563 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:34,563 | INFO | gpu_engine | Match → name=Naveen, sim=0.556, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:34,563 | INFO | gpu_engine | Frame processed in 57.19 ms
+2026-02-04 09:29:34,768 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:34,768 | INFO | gpu_engine | Payload size (b64 chars): 245752
+2026-02-04 09:29:34,768 | INFO | gpu_engine | Decoded image bytes: 184313
+2026-02-04 09:29:34,794 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:34,824 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:34,824 | INFO | gpu_engine | Match → name=Naveen, sim=0.551, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:34,825 | INFO | gpu_engine | Frame processed in 56.42 ms
+2026-02-04 09:29:35,019 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:35,019 | INFO | gpu_engine | Payload size (b64 chars): 233428
+2026-02-04 09:29:35,019 | INFO | gpu_engine | Decoded image bytes: 175070
+2026-02-04 09:29:35,044 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:35,090 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:35,091 | INFO | gpu_engine | Match → name=Naveen, sim=0.547, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:35,091 | INFO | gpu_engine | Frame processed in 71.60 ms
+2026-02-04 09:29:35,282 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:35,283 | INFO | gpu_engine | Payload size (b64 chars): 240948
+2026-02-04 09:29:35,283 | INFO | gpu_engine | Decoded image bytes: 180710
+2026-02-04 09:29:35,306 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:35,351 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:35,352 | INFO | gpu_engine | Match → name=Naveen, sim=0.572, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:35,352 | INFO | gpu_engine | Frame processed in 69.30 ms
+2026-02-04 09:29:35,552 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:35,552 | INFO | gpu_engine | Payload size (b64 chars): 246644
+2026-02-04 09:29:35,552 | INFO | gpu_engine | Decoded image bytes: 184981
+2026-02-04 09:29:35,578 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:35,628 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:35,628 | INFO | gpu_engine | Match → name=Naveen, sim=0.538, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:35,628 | INFO | gpu_engine | Frame processed in 76.01 ms
+2026-02-04 09:29:35,816 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:35,816 | INFO | gpu_engine | Payload size (b64 chars): 250244
+2026-02-04 09:29:35,816 | INFO | gpu_engine | Decoded image bytes: 187681
+2026-02-04 09:29:35,840 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:35,870 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:35,871 | INFO | gpu_engine | Match → name=Naveen, sim=0.550, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:35,871 | INFO | gpu_engine | Frame processed in 55.13 ms
+2026-02-04 09:29:36,082 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:36,082 | INFO | gpu_engine | Payload size (b64 chars): 243680
+2026-02-04 09:29:36,082 | INFO | gpu_engine | Decoded image bytes: 182759
+2026-02-04 09:29:36,106 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:36,150 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:36,150 | INFO | gpu_engine | Match → name=Naveen, sim=0.551, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:36,151 | INFO | gpu_engine | Frame processed in 68.21 ms
+2026-02-04 09:29:36,350 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:36,350 | INFO | gpu_engine | Payload size (b64 chars): 251508
+2026-02-04 09:29:36,350 | INFO | gpu_engine | Decoded image bytes: 188631
+2026-02-04 09:29:36,374 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:36,414 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:36,414 | INFO | gpu_engine | Match → name=Naveen, sim=0.574, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:36,414 | INFO | gpu_engine | Frame processed in 63.79 ms
+2026-02-04 09:29:36,620 | INFO | gpu_engine | 📥 /process called
+2026-02-04 09:29:36,620 | INFO | gpu_engine | Payload size (b64 chars): 250312
+2026-02-04 09:29:36,621 | INFO | gpu_engine | Decoded image bytes: 187733
+2026-02-04 09:29:36,644 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 09:29:36,673 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 09:29:36,674 | INFO | gpu_engine | Match → name=Naveen, sim=0.573, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 09:29:36,674 | INFO | gpu_engine | Frame processed in 53.52 ms
+2026-02-04 04:01:22,227 | INFO | gpu_engine | Loading YOLO face detector...
+2026-02-04 04:01:22,285 | INFO | gpu_engine | YOLO running on CPU
+2026-02-04 04:01:22,285 | INFO | gpu_engine | Loading InsightFace buffalo_s...
+2026-02-04 04:01:23,426 | INFO | gpu_engine | InsightFace model ready
+2026-02-04 04:01:23,428 | INFO | gpu_engine | Loaded 6 faces from DB for recognition
+2026-02-04 04:01:23,446 | INFO | gpu_engine | 🚀 Starting GPU Face Engine on :8000
+2026-02-04 04:01:23,496 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:23,496 | INFO | gpu_engine | Payload size (b64 chars): 201876
+2026-02-04 04:01:23,497 | INFO | gpu_engine | Decoded image bytes: 151405
+2026-02-04 04:01:23,582 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:23,644 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:23,645 | INFO | gpu_engine | Match → name=Naveen, sim=0.627, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:23,646 | INFO | gpu_engine | Frame processed in 149.11 ms
+2026-02-04 04:01:23,763 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:23,763 | INFO | gpu_engine | Payload size (b64 chars): 204264
+2026-02-04 04:01:23,764 | INFO | gpu_engine | Decoded image bytes: 153196
+2026-02-04 04:01:23,789 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:23,836 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:23,837 | INFO | gpu_engine | Match → name=Naveen, sim=0.602, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:23,837 | INFO | gpu_engine | Frame processed in 73.95 ms
+2026-02-04 04:01:24,027 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:24,028 | INFO | gpu_engine | Payload size (b64 chars): 212972
+2026-02-04 04:01:24,028 | INFO | gpu_engine | Decoded image bytes: 159727
+2026-02-04 04:01:24,054 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:24,096 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:24,096 | INFO | gpu_engine | Match → name=Naveen, sim=0.632, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:24,097 | INFO | gpu_engine | Frame processed in 68.97 ms
+2026-02-04 04:01:24,298 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:24,298 | INFO | gpu_engine | Payload size (b64 chars): 227232
+2026-02-04 04:01:24,299 | INFO | gpu_engine | Decoded image bytes: 170422
+2026-02-04 04:01:24,324 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:24,376 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:24,377 | INFO | gpu_engine | Match → name=Naveen, sim=0.631, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:24,377 | INFO | gpu_engine | Frame processed in 78.51 ms
+2026-02-04 04:01:24,556 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:24,556 | INFO | gpu_engine | Payload size (b64 chars): 222128
+2026-02-04 04:01:24,557 | INFO | gpu_engine | Decoded image bytes: 166594
+2026-02-04 04:01:24,582 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:24,635 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:24,635 | INFO | gpu_engine | Match → name=Naveen, sim=0.643, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:24,635 | INFO | gpu_engine | Frame processed in 78.86 ms
+2026-02-04 04:01:24,827 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:24,827 | INFO | gpu_engine | Payload size (b64 chars): 226172
+2026-02-04 04:01:24,828 | INFO | gpu_engine | Decoded image bytes: 169628
+2026-02-04 04:01:24,852 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:24,889 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:24,889 | INFO | gpu_engine | Match → name=Naveen, sim=0.653, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:24,890 | INFO | gpu_engine | Frame processed in 62.12 ms
+2026-02-04 04:01:25,098 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:25,098 | INFO | gpu_engine | Payload size (b64 chars): 229420
+2026-02-04 04:01:25,098 | INFO | gpu_engine | Decoded image bytes: 172065
+2026-02-04 04:01:25,125 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:25,164 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:25,165 | INFO | gpu_engine | Match → name=Naveen, sim=0.650, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:25,165 | INFO | gpu_engine | Frame processed in 66.98 ms
+2026-02-04 04:01:25,361 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:25,361 | INFO | gpu_engine | Payload size (b64 chars): 234000
+2026-02-04 04:01:25,362 | INFO | gpu_engine | Decoded image bytes: 175498
+2026-02-04 04:01:25,393 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:25,454 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:25,454 | INFO | gpu_engine | Match → name=Naveen, sim=0.640, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:25,454 | INFO | gpu_engine | Frame processed in 93.04 ms
+2026-02-04 04:01:25,625 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:25,625 | INFO | gpu_engine | Payload size (b64 chars): 255188
+2026-02-04 04:01:25,625 | INFO | gpu_engine | Decoded image bytes: 191391
+2026-02-04 04:01:25,650 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:25,686 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:25,687 | INFO | gpu_engine | Match → name=Naveen, sim=0.644, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:25,687 | INFO | gpu_engine | Frame processed in 61.76 ms
+2026-02-04 04:01:25,892 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:25,892 | INFO | gpu_engine | Payload size (b64 chars): 247080
+2026-02-04 04:01:25,892 | INFO | gpu_engine | Decoded image bytes: 185310
+2026-02-04 04:01:25,918 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:25,968 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:25,968 | INFO | gpu_engine | Match → name=Naveen, sim=0.650, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:25,968 | INFO | gpu_engine | Frame processed in 76.17 ms
+2026-02-04 04:01:26,160 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:26,160 | INFO | gpu_engine | Payload size (b64 chars): 250604
+2026-02-04 04:01:26,161 | INFO | gpu_engine | Decoded image bytes: 187951
+2026-02-04 04:01:26,184 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:26,220 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:26,220 | INFO | gpu_engine | Match → name=Naveen, sim=0.679, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:26,220 | INFO | gpu_engine | Frame processed in 59.88 ms
+2026-02-04 04:01:26,428 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:26,428 | INFO | gpu_engine | Payload size (b64 chars): 246876
+2026-02-04 04:01:26,428 | INFO | gpu_engine | Decoded image bytes: 185155
+2026-02-04 04:01:26,452 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:26,493 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:26,493 | INFO | gpu_engine | Match → name=Naveen, sim=0.665, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:26,493 | INFO | gpu_engine | Frame processed in 65.83 ms
+2026-02-04 04:01:26,691 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:26,692 | INFO | gpu_engine | Payload size (b64 chars): 244952
+2026-02-04 04:01:26,692 | INFO | gpu_engine | Decoded image bytes: 183714
+2026-02-04 04:01:26,716 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:26,769 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:26,769 | INFO | gpu_engine | Match → name=Naveen, sim=0.676, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:26,769 | INFO | gpu_engine | Frame processed in 77.83 ms
+2026-02-04 04:01:26,963 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:26,963 | INFO | gpu_engine | Payload size (b64 chars): 240072
+2026-02-04 04:01:26,963 | INFO | gpu_engine | Decoded image bytes: 180052
+2026-02-04 04:01:26,988 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:27,033 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:27,034 | INFO | gpu_engine | Match → name=Naveen, sim=0.668, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:27,034 | INFO | gpu_engine | Frame processed in 70.76 ms
+2026-02-04 04:01:27,232 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:27,232 | INFO | gpu_engine | Payload size (b64 chars): 241052
+2026-02-04 04:01:27,232 | INFO | gpu_engine | Decoded image bytes: 180787
+2026-02-04 04:01:27,257 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:27,290 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:27,291 | INFO | gpu_engine | Match → name=Naveen, sim=0.670, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:27,291 | INFO | gpu_engine | Frame processed in 59.19 ms
+2026-02-04 04:01:27,491 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:27,491 | INFO | gpu_engine | Payload size (b64 chars): 243428
+2026-02-04 04:01:27,491 | INFO | gpu_engine | Decoded image bytes: 182569
+2026-02-04 04:01:27,516 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:27,562 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:27,562 | INFO | gpu_engine | Match → name=Naveen, sim=0.679, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:27,563 | INFO | gpu_engine | Frame processed in 71.89 ms
+2026-02-04 04:01:27,767 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:27,767 | INFO | gpu_engine | Payload size (b64 chars): 247100
+2026-02-04 04:01:27,767 | INFO | gpu_engine | Decoded image bytes: 185323
+2026-02-04 04:01:27,800 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:27,888 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:27,889 | INFO | gpu_engine | Match → name=Naveen, sim=0.658, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:27,889 | INFO | gpu_engine | Frame processed in 122.36 ms
+2026-02-04 04:01:28,026 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:28,026 | INFO | gpu_engine | Payload size (b64 chars): 237652
+2026-02-04 04:01:28,026 | INFO | gpu_engine | Decoded image bytes: 178239
+2026-02-04 04:01:28,052 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:28,102 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:28,102 | INFO | gpu_engine | Match → name=Naveen, sim=0.665, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:28,102 | INFO | gpu_engine | Frame processed in 76.31 ms
+2026-02-04 04:01:28,287 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:28,287 | INFO | gpu_engine | Payload size (b64 chars): 250072
+2026-02-04 04:01:28,287 | INFO | gpu_engine | Decoded image bytes: 187553
+2026-02-04 04:01:28,316 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:28,354 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:28,354 | INFO | gpu_engine | Match → name=Naveen, sim=0.666, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:28,354 | INFO | gpu_engine | Frame processed in 67.17 ms
+2026-02-04 04:01:28,557 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:28,557 | INFO | gpu_engine | Payload size (b64 chars): 244020
+2026-02-04 04:01:28,558 | INFO | gpu_engine | Decoded image bytes: 183015
+2026-02-04 04:01:28,582 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:28,620 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:28,620 | INFO | gpu_engine | Match → name=Naveen, sim=0.668, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:28,620 | INFO | gpu_engine | Frame processed in 62.70 ms
+2026-02-04 04:01:28,821 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:28,821 | INFO | gpu_engine | Payload size (b64 chars): 244820
+2026-02-04 04:01:28,821 | INFO | gpu_engine | Decoded image bytes: 183614
+2026-02-04 04:01:28,847 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:28,884 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:28,884 | INFO | gpu_engine | Match → name=Naveen, sim=0.667, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:28,884 | INFO | gpu_engine | Frame processed in 63.83 ms
+2026-02-04 04:01:29,095 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:29,095 | INFO | gpu_engine | Payload size (b64 chars): 254552
+2026-02-04 04:01:29,095 | INFO | gpu_engine | Decoded image bytes: 190912
+2026-02-04 04:01:29,119 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:29,153 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:29,154 | INFO | gpu_engine | Match → name=Naveen, sim=0.644, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:29,154 | INFO | gpu_engine | Frame processed in 58.51 ms
+2026-02-04 04:01:29,356 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:29,356 | INFO | gpu_engine | Payload size (b64 chars): 247960
+2026-02-04 04:01:29,357 | INFO | gpu_engine | Decoded image bytes: 185969
+2026-02-04 04:01:29,382 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:29,440 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:29,440 | INFO | gpu_engine | Match → name=Naveen, sim=0.645, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:29,440 | INFO | gpu_engine | Frame processed in 83.92 ms
+2026-02-04 04:01:29,623 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:29,623 | INFO | gpu_engine | Payload size (b64 chars): 253136
+2026-02-04 04:01:29,624 | INFO | gpu_engine | Decoded image bytes: 189851
+2026-02-04 04:01:29,652 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:29,717 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:29,717 | INFO | gpu_engine | Match → name=Naveen, sim=0.645, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:29,717 | INFO | gpu_engine | Frame processed in 93.91 ms
+2026-02-04 04:01:29,891 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:29,891 | INFO | gpu_engine | Payload size (b64 chars): 250144
+2026-02-04 04:01:29,891 | INFO | gpu_engine | Decoded image bytes: 187608
+2026-02-04 04:01:29,922 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:29,971 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:29,971 | INFO | gpu_engine | Match → name=Naveen, sim=0.666, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:29,972 | INFO | gpu_engine | Frame processed in 80.34 ms
+2026-02-04 04:01:30,260 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:30,260 | INFO | gpu_engine | Payload size (b64 chars): 253424
+2026-02-04 04:01:30,261 | INFO | gpu_engine | Decoded image bytes: 190066
+2026-02-04 04:01:30,284 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:30,327 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:30,328 | INFO | gpu_engine | Match → name=Naveen, sim=0.663, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:30,328 | INFO | gpu_engine | Frame processed in 67.34 ms
+2026-02-04 04:01:30,517 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:30,518 | INFO | gpu_engine | Payload size (b64 chars): 255208
+2026-02-04 04:01:30,518 | INFO | gpu_engine | Decoded image bytes: 191405
+2026-02-04 04:01:30,544 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:30,586 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:30,586 | INFO | gpu_engine | Match → name=Naveen, sim=0.659, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:30,587 | INFO | gpu_engine | Frame processed in 68.95 ms
+2026-02-04 04:01:30,791 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:30,791 | INFO | gpu_engine | Payload size (b64 chars): 249048
+2026-02-04 04:01:30,791 | INFO | gpu_engine | Decoded image bytes: 186786
+2026-02-04 04:01:30,828 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:30,903 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:30,903 | INFO | gpu_engine | Match → name=Naveen, sim=0.649, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:30,904 | INFO | gpu_engine | Frame processed in 112.97 ms
+2026-02-04 04:01:31,043 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:31,044 | INFO | gpu_engine | Payload size (b64 chars): 221080
+2026-02-04 04:01:31,044 | INFO | gpu_engine | Decoded image bytes: 165809
+2026-02-04 04:01:31,077 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:31,138 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:31,139 | INFO | gpu_engine | Match → name=Naveen, sim=0.631, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:31,139 | INFO | gpu_engine | Frame processed in 95.27 ms
+2026-02-04 04:01:31,310 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:31,310 | INFO | gpu_engine | Payload size (b64 chars): 236740
+2026-02-04 04:01:31,310 | INFO | gpu_engine | Decoded image bytes: 177553
+2026-02-04 04:01:31,342 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:31,388 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:31,388 | INFO | gpu_engine | Match → name=Naveen, sim=0.642, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:31,389 | INFO | gpu_engine | Frame processed in 78.85 ms
+2026-02-04 04:01:31,570 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:31,571 | INFO | gpu_engine | Payload size (b64 chars): 238820
+2026-02-04 04:01:31,571 | INFO | gpu_engine | Decoded image bytes: 179113
+2026-02-04 04:01:31,597 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:31,633 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:31,633 | INFO | gpu_engine | Match → name=Naveen, sim=0.650, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:31,633 | INFO | gpu_engine | Frame processed in 62.79 ms
+2026-02-04 04:01:31,845 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:31,845 | INFO | gpu_engine | Payload size (b64 chars): 247440
+2026-02-04 04:01:31,845 | INFO | gpu_engine | Decoded image bytes: 185578
+2026-02-04 04:01:31,874 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:31,912 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:31,912 | INFO | gpu_engine | Match → name=Naveen, sim=0.668, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:31,912 | INFO | gpu_engine | Frame processed in 67.46 ms
+2026-02-04 04:01:32,107 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:32,107 | INFO | gpu_engine | Payload size (b64 chars): 255884
+2026-02-04 04:01:32,107 | INFO | gpu_engine | Decoded image bytes: 191912
+2026-02-04 04:01:32,132 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:32,185 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:32,186 | INFO | gpu_engine | Match → name=Naveen, sim=0.637, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:32,186 | INFO | gpu_engine | Frame processed in 79.18 ms
+2026-02-04 04:01:32,377 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:32,377 | INFO | gpu_engine | Payload size (b64 chars): 260224
+2026-02-04 04:01:32,377 | INFO | gpu_engine | Decoded image bytes: 195167
+2026-02-04 04:01:32,401 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:32,443 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:32,443 | INFO | gpu_engine | Match → name=Naveen, sim=0.639, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:32,443 | INFO | gpu_engine | Frame processed in 65.95 ms
+2026-02-04 04:01:32,635 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:32,635 | INFO | gpu_engine | Payload size (b64 chars): 258132
+2026-02-04 04:01:32,636 | INFO | gpu_engine | Decoded image bytes: 193597
+2026-02-04 04:01:32,664 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:32,726 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:32,727 | INFO | gpu_engine | Match → name=Naveen, sim=0.621, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:32,727 | INFO | gpu_engine | Frame processed in 91.41 ms
+2026-02-04 04:01:32,908 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:32,909 | INFO | gpu_engine | Payload size (b64 chars): 257516
+2026-02-04 04:01:32,909 | INFO | gpu_engine | Decoded image bytes: 193136
+2026-02-04 04:01:32,939 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:32,986 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:32,986 | INFO | gpu_engine | Match → name=Naveen, sim=0.631, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:32,987 | INFO | gpu_engine | Frame processed in 77.92 ms
+2026-02-04 04:01:33,171 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:33,171 | INFO | gpu_engine | Payload size (b64 chars): 264960
+2026-02-04 04:01:33,171 | INFO | gpu_engine | Decoded image bytes: 198720
+2026-02-04 04:01:33,200 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:33,255 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:33,256 | INFO | gpu_engine | Match → name=Naveen, sim=0.657, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:33,256 | INFO | gpu_engine | Frame processed in 85.05 ms
+2026-02-04 04:01:55,850 | INFO | gpu_engine | Loading YOLO face detector...
+2026-02-04 04:01:55,891 | INFO | gpu_engine | YOLO running on CPU
+2026-02-04 04:01:55,891 | INFO | gpu_engine | Loading InsightFace buffalo_s...
+2026-02-04 04:01:57,035 | INFO | gpu_engine | InsightFace model ready
+2026-02-04 04:01:57,035 | INFO | gpu_engine | Loaded 6 faces from DB for recognition
+2026-02-04 04:01:57,049 | INFO | gpu_engine | 🚀 Starting GPU Face Engine on :8000
+2026-02-04 04:01:57,265 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:57,265 | INFO | gpu_engine | Payload size (b64 chars): 249004
+2026-02-04 04:01:57,265 | INFO | gpu_engine | Decoded image bytes: 186752
+2026-02-04 04:01:57,313 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:57,367 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:57,367 | INFO | gpu_engine | Match → name=Naveen, sim=0.630, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:57,368 | INFO | gpu_engine | Frame processed in 102.74 ms
+2026-02-04 04:01:57,529 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:57,529 | INFO | gpu_engine | Payload size (b64 chars): 207872
+2026-02-04 04:01:57,529 | INFO | gpu_engine | Decoded image bytes: 155904
+2026-02-04 04:01:57,555 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:57,594 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:57,594 | INFO | gpu_engine | Match → name=Naveen, sim=0.563, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:57,594 | INFO | gpu_engine | Frame processed in 65.34 ms
+2026-02-04 04:01:57,797 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:57,797 | INFO | gpu_engine | Payload size (b64 chars): 215108
+2026-02-04 04:01:57,798 | INFO | gpu_engine | Decoded image bytes: 161330
+2026-02-04 04:01:57,821 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:57,875 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:57,875 | INFO | gpu_engine | Match → name=Naveen, sim=0.620, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:57,875 | INFO | gpu_engine | Frame processed in 77.68 ms
+2026-02-04 04:01:58,064 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:58,064 | INFO | gpu_engine | Payload size (b64 chars): 233788
+2026-02-04 04:01:58,065 | INFO | gpu_engine | Decoded image bytes: 175340
+2026-02-04 04:01:58,090 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:58,127 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:58,127 | INFO | gpu_engine | Match → name=Naveen, sim=0.651, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:58,127 | INFO | gpu_engine | Frame processed in 62.73 ms
+2026-02-04 04:01:58,332 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:58,332 | INFO | gpu_engine | Payload size (b64 chars): 250372
+2026-02-04 04:01:58,333 | INFO | gpu_engine | Decoded image bytes: 187778
+2026-02-04 04:01:58,360 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:58,409 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:58,409 | INFO | gpu_engine | Match → name=Naveen, sim=0.665, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:58,409 | INFO | gpu_engine | Frame processed in 76.54 ms
+2026-02-04 04:01:58,598 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:58,599 | INFO | gpu_engine | Payload size (b64 chars): 252200
+2026-02-04 04:01:58,599 | INFO | gpu_engine | Decoded image bytes: 189149
+2026-02-04 04:01:58,625 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:58,681 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:58,681 | INFO | gpu_engine | Match → name=Naveen, sim=0.673, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:58,681 | INFO | gpu_engine | Frame processed in 82.93 ms
+2026-02-04 04:01:58,866 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:58,866 | INFO | gpu_engine | Payload size (b64 chars): 262860
+2026-02-04 04:01:58,866 | INFO | gpu_engine | Decoded image bytes: 197144
+2026-02-04 04:01:58,889 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:58,930 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:58,930 | INFO | gpu_engine | Match → name=Naveen, sim=0.669, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:58,930 | INFO | gpu_engine | Frame processed in 64.63 ms
+2026-02-04 04:01:59,129 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:59,129 | INFO | gpu_engine | Payload size (b64 chars): 273936
+2026-02-04 04:01:59,129 | INFO | gpu_engine | Decoded image bytes: 205450
+2026-02-04 04:01:59,154 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:59,194 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:59,194 | INFO | gpu_engine | Match → name=Naveen, sim=0.665, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:59,194 | INFO | gpu_engine | Frame processed in 65.76 ms
+2026-02-04 04:01:59,397 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:59,397 | INFO | gpu_engine | Payload size (b64 chars): 271984
+2026-02-04 04:01:59,397 | INFO | gpu_engine | Decoded image bytes: 203986
+2026-02-04 04:01:59,422 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:59,467 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:59,467 | INFO | gpu_engine | Match → name=Naveen, sim=0.657, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:59,468 | INFO | gpu_engine | Frame processed in 70.50 ms
+2026-02-04 04:01:59,664 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:59,664 | INFO | gpu_engine | Payload size (b64 chars): 278280
+2026-02-04 04:01:59,664 | INFO | gpu_engine | Decoded image bytes: 208709
+2026-02-04 04:01:59,688 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:59,729 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:59,730 | INFO | gpu_engine | Match → name=Naveen, sim=0.682, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:59,730 | INFO | gpu_engine | Frame processed in 66.16 ms
+2026-02-04 04:01:59,938 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:01:59,939 | INFO | gpu_engine | Payload size (b64 chars): 276120
+2026-02-04 04:01:59,939 | INFO | gpu_engine | Decoded image bytes: 207089
+2026-02-04 04:01:59,963 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:01:59,999 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:01:59,999 | INFO | gpu_engine | Match → name=Naveen, sim=0.674, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:01:59,999 | INFO | gpu_engine | Frame processed in 60.56 ms
+2026-02-04 04:02:00,267 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:00,267 | INFO | gpu_engine | Payload size (b64 chars): 269172
+2026-02-04 04:02:00,268 | INFO | gpu_engine | Decoded image bytes: 201879
+2026-02-04 04:02:00,295 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:00,334 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:00,335 | INFO | gpu_engine | Match → name=Naveen, sim=0.674, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:00,335 | INFO | gpu_engine | Frame processed in 67.39 ms
+2026-02-04 04:02:00,525 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:00,525 | INFO | gpu_engine | Payload size (b64 chars): 276200
+2026-02-04 04:02:00,525 | INFO | gpu_engine | Decoded image bytes: 207149
+2026-02-04 04:02:00,552 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:00,587 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:00,588 | INFO | gpu_engine | Match → name=Naveen, sim=0.682, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:00,588 | INFO | gpu_engine | Frame processed in 62.86 ms
+2026-02-04 04:02:00,794 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:00,794 | INFO | gpu_engine | Payload size (b64 chars): 292712
+2026-02-04 04:02:00,794 | INFO | gpu_engine | Decoded image bytes: 219534
+2026-02-04 04:02:00,826 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:00,883 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:00,883 | INFO | gpu_engine | Match → name=Naveen, sim=0.666, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:00,883 | INFO | gpu_engine | Frame processed in 89.01 ms
+2026-02-04 04:02:01,061 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:01,061 | INFO | gpu_engine | Payload size (b64 chars): 275560
+2026-02-04 04:02:01,061 | INFO | gpu_engine | Decoded image bytes: 206670
+2026-02-04 04:02:01,086 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:01,121 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:01,121 | INFO | gpu_engine | Match → name=Naveen, sim=0.684, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:01,122 | INFO | gpu_engine | Frame processed in 60.43 ms
+2026-02-04 04:02:01,321 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:01,321 | INFO | gpu_engine | Payload size (b64 chars): 283904
+2026-02-04 04:02:01,322 | INFO | gpu_engine | Decoded image bytes: 212926
+2026-02-04 04:02:01,346 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:01,392 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:01,392 | INFO | gpu_engine | Match → name=Naveen, sim=0.689, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:01,392 | INFO | gpu_engine | Frame processed in 70.88 ms
+2026-02-04 04:02:01,588 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:01,588 | INFO | gpu_engine | Payload size (b64 chars): 286520
+2026-02-04 04:02:01,589 | INFO | gpu_engine | Decoded image bytes: 214890
+2026-02-04 04:02:01,615 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:01,655 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:01,656 | INFO | gpu_engine | Match → name=Naveen, sim=0.678, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:01,656 | INFO | gpu_engine | Frame processed in 67.65 ms
+2026-02-04 04:02:01,854 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:01,854 | INFO | gpu_engine | Payload size (b64 chars): 287596
+2026-02-04 04:02:01,855 | INFO | gpu_engine | Decoded image bytes: 215697
+2026-02-04 04:02:01,879 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:01,928 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:01,928 | INFO | gpu_engine | Match → name=Naveen, sim=0.681, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:01,929 | INFO | gpu_engine | Frame processed in 74.24 ms
+2026-02-04 04:02:02,120 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:02,120 | INFO | gpu_engine | Payload size (b64 chars): 289692
+2026-02-04 04:02:02,120 | INFO | gpu_engine | Decoded image bytes: 217269
+2026-02-04 04:02:02,147 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:02,199 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:02,199 | INFO | gpu_engine | Match → name=Naveen, sim=0.691, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:02,199 | INFO | gpu_engine | Frame processed in 79.34 ms
+2026-02-04 04:02:02,393 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:02,393 | INFO | gpu_engine | Payload size (b64 chars): 287032
+2026-02-04 04:02:02,394 | INFO | gpu_engine | Decoded image bytes: 215274
+2026-02-04 04:02:02,432 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:02,510 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:02,511 | INFO | gpu_engine | Match → name=Naveen, sim=0.677, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:02,511 | INFO | gpu_engine | Frame processed in 117.95 ms
+2026-02-04 04:02:02,652 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:02,652 | INFO | gpu_engine | Payload size (b64 chars): 265100
+2026-02-04 04:02:02,652 | INFO | gpu_engine | Decoded image bytes: 198824
+2026-02-04 04:02:02,677 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:02,723 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:02,723 | INFO | gpu_engine | Match → name=Naveen, sim=0.685, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:02,724 | INFO | gpu_engine | Frame processed in 71.93 ms
+2026-02-04 04:02:02,918 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:02,919 | INFO | gpu_engine | Payload size (b64 chars): 254348
+2026-02-04 04:02:02,919 | INFO | gpu_engine | Decoded image bytes: 190759
+2026-02-04 04:02:02,943 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:02,992 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:02,992 | INFO | gpu_engine | Match → name=Naveen, sim=0.634, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:02,992 | INFO | gpu_engine | Frame processed in 73.49 ms
+2026-02-04 04:02:03,185 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:03,185 | INFO | gpu_engine | Payload size (b64 chars): 255740
+2026-02-04 04:02:03,185 | INFO | gpu_engine | Decoded image bytes: 191803
+2026-02-04 04:02:03,212 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:03,285 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:03,286 | INFO | gpu_engine | Match → name=Naveen, sim=0.662, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:03,286 | INFO | gpu_engine | Frame processed in 101.08 ms
+2026-02-04 04:02:03,451 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:03,451 | INFO | gpu_engine | Payload size (b64 chars): 268448
+2026-02-04 04:02:03,452 | INFO | gpu_engine | Decoded image bytes: 201334
+2026-02-04 04:02:03,478 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:03,517 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:03,517 | INFO | gpu_engine | Match → name=Naveen, sim=0.673, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:03,517 | INFO | gpu_engine | Frame processed in 66.13 ms
+2026-02-04 04:02:03,719 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:03,719 | INFO | gpu_engine | Payload size (b64 chars): 271476
+2026-02-04 04:02:03,719 | INFO | gpu_engine | Decoded image bytes: 203606
+2026-02-04 04:02:03,750 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:03,795 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:03,795 | INFO | gpu_engine | Match → name=Naveen, sim=0.662, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:03,795 | INFO | gpu_engine | Frame processed in 76.71 ms
+2026-02-04 04:02:03,986 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:03,986 | INFO | gpu_engine | Payload size (b64 chars): 273804
+2026-02-04 04:02:03,987 | INFO | gpu_engine | Decoded image bytes: 205353
+2026-02-04 04:02:04,013 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:04,060 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:04,060 | INFO | gpu_engine | Match → name=Naveen, sim=0.674, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:04,061 | INFO | gpu_engine | Frame processed in 74.10 ms
+2026-02-04 04:02:04,252 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:04,252 | INFO | gpu_engine | Payload size (b64 chars): 271760
+2026-02-04 04:02:04,252 | INFO | gpu_engine | Decoded image bytes: 203820
+2026-02-04 04:02:04,277 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:04,325 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:04,326 | INFO | gpu_engine | Match → name=Naveen, sim=0.678, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:04,326 | INFO | gpu_engine | Frame processed in 73.79 ms
+2026-02-04 04:02:04,528 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:04,528 | INFO | gpu_engine | Payload size (b64 chars): 272240
+2026-02-04 04:02:04,528 | INFO | gpu_engine | Decoded image bytes: 204180
+2026-02-04 04:02:04,556 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:04,599 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:04,600 | INFO | gpu_engine | Match → name=Naveen, sim=0.680, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:04,600 | INFO | gpu_engine | Frame processed in 71.95 ms
+2026-02-04 04:02:04,790 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:04,790 | INFO | gpu_engine | Payload size (b64 chars): 281352
+2026-02-04 04:02:04,790 | INFO | gpu_engine | Decoded image bytes: 211013
+2026-02-04 04:02:04,817 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:04,861 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:04,862 | INFO | gpu_engine | Match → name=Naveen, sim=0.683, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:04,862 | INFO | gpu_engine | Frame processed in 71.85 ms
+2026-02-04 04:02:05,122 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:05,122 | INFO | gpu_engine | Payload size (b64 chars): 284572
+2026-02-04 04:02:05,123 | INFO | gpu_engine | Decoded image bytes: 213428
+2026-02-04 04:02:05,152 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:05,197 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:05,197 | INFO | gpu_engine | Match → name=Naveen, sim=0.677, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:05,197 | INFO | gpu_engine | Frame processed in 74.94 ms
+2026-02-04 04:02:05,262 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:05,262 | INFO | gpu_engine | Payload size (b64 chars): 281716
+2026-02-04 04:02:05,263 | INFO | gpu_engine | Decoded image bytes: 211286
+2026-02-04 04:02:05,288 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:05,347 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:05,347 | INFO | gpu_engine | Match → name=Naveen, sim=0.674, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:05,347 | INFO | gpu_engine | Frame processed in 85.15 ms
+2026-02-04 04:02:05,522 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:05,522 | INFO | gpu_engine | Payload size (b64 chars): 286272
+2026-02-04 04:02:05,523 | INFO | gpu_engine | Decoded image bytes: 214704
+2026-02-04 04:02:05,551 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:05,602 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:05,602 | INFO | gpu_engine | Match → name=Naveen, sim=0.682, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:05,602 | INFO | gpu_engine | Frame processed in 80.05 ms
+2026-02-04 04:02:05,790 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:05,790 | INFO | gpu_engine | Payload size (b64 chars): 300636
+2026-02-04 04:02:05,790 | INFO | gpu_engine | Decoded image bytes: 225475
+2026-02-04 04:02:05,815 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:05,864 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:05,865 | INFO | gpu_engine | Match → name=Naveen, sim=0.682, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:05,865 | INFO | gpu_engine | Frame processed in 75.20 ms
+2026-02-04 04:02:06,058 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:06,058 | INFO | gpu_engine | Payload size (b64 chars): 292968
+2026-02-04 04:02:06,058 | INFO | gpu_engine | Decoded image bytes: 219724
+2026-02-04 04:02:06,084 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:06,135 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:06,135 | INFO | gpu_engine | Match → name=Naveen, sim=0.679, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:06,135 | INFO | gpu_engine | Frame processed in 77.18 ms
+2026-02-04 04:02:06,323 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:06,323 | INFO | gpu_engine | Payload size (b64 chars): 284636
+2026-02-04 04:02:06,324 | INFO | gpu_engine | Decoded image bytes: 213475
+2026-02-04 04:02:06,350 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:06,400 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:06,401 | INFO | gpu_engine | Match → name=Naveen, sim=0.685, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:06,401 | INFO | gpu_engine | Frame processed in 77.45 ms
+2026-02-04 04:02:06,589 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:06,589 | INFO | gpu_engine | Payload size (b64 chars): 282624
+2026-02-04 04:02:06,589 | INFO | gpu_engine | Decoded image bytes: 211967
+2026-02-04 04:02:06,616 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:06,653 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:06,653 | INFO | gpu_engine | Match → name=Naveen, sim=0.665, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:06,653 | INFO | gpu_engine | Frame processed in 64.33 ms
+2026-02-04 04:02:06,915 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:06,915 | INFO | gpu_engine | Payload size (b64 chars): 273124
+2026-02-04 04:02:06,916 | INFO | gpu_engine | Decoded image bytes: 204843
+2026-02-04 04:02:06,939 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:06,977 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:06,978 | INFO | gpu_engine | Match → name=Naveen, sim=0.653, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:06,978 | INFO | gpu_engine | Frame processed in 62.47 ms
+2026-02-04 04:02:07,128 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:07,128 | INFO | gpu_engine | Payload size (b64 chars): 247580
+2026-02-04 04:02:07,129 | INFO | gpu_engine | Decoded image bytes: 185683
+2026-02-04 04:02:07,152 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:07,188 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:07,188 | INFO | gpu_engine | Match → name=Naveen, sim=0.652, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:07,189 | INFO | gpu_engine | Frame processed in 60.18 ms
+2026-02-04 04:02:07,394 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:07,394 | INFO | gpu_engine | Payload size (b64 chars): 287968
+2026-02-04 04:02:07,395 | INFO | gpu_engine | Decoded image bytes: 215974
+2026-02-04 04:02:07,427 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:07,493 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:07,494 | INFO | gpu_engine | Match → name=Naveen, sim=0.664, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:07,494 | INFO | gpu_engine | Frame processed in 99.72 ms
+2026-02-04 04:02:07,655 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:07,655 | INFO | gpu_engine | Payload size (b64 chars): 297564
+2026-02-04 04:02:07,656 | INFO | gpu_engine | Decoded image bytes: 223173
+2026-02-04 04:02:07,681 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:07,719 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:07,719 | INFO | gpu_engine | Match → name=Naveen, sim=0.617, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:07,720 | INFO | gpu_engine | Frame processed in 64.19 ms
+2026-02-04 04:02:07,926 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:07,926 | INFO | gpu_engine | Payload size (b64 chars): 301460
+2026-02-04 04:02:07,926 | INFO | gpu_engine | Decoded image bytes: 226093
+2026-02-04 04:02:07,951 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:07,987 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:07,988 | INFO | gpu_engine | Match → name=Naveen, sim=0.619, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:07,988 | INFO | gpu_engine | Frame processed in 62.01 ms
+2026-02-04 04:02:08,197 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:08,197 | INFO | gpu_engine | Payload size (b64 chars): 298980
+2026-02-04 04:02:08,197 | INFO | gpu_engine | Decoded image bytes: 224235
+2026-02-04 04:02:08,225 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:08,273 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:08,273 | INFO | gpu_engine | Match → name=Naveen, sim=0.608, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:08,273 | INFO | gpu_engine | Frame processed in 76.65 ms
+2026-02-04 04:02:08,465 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:08,465 | INFO | gpu_engine | Payload size (b64 chars): 275804
+2026-02-04 04:02:08,465 | INFO | gpu_engine | Decoded image bytes: 206851
+2026-02-04 04:02:08,497 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:08,591 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:08,591 | INFO | gpu_engine | Match → name=Naveen, sim=0.643, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:08,592 | INFO | gpu_engine | Frame processed in 126.53 ms
+2026-02-04 04:02:08,730 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:08,730 | INFO | gpu_engine | Payload size (b64 chars): 269076
+2026-02-04 04:02:08,730 | INFO | gpu_engine | Decoded image bytes: 201805
+2026-02-04 04:02:08,761 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:08,815 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:08,816 | INFO | gpu_engine | Match → name=Naveen, sim=0.652, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:08,816 | INFO | gpu_engine | Frame processed in 86.35 ms
+2026-02-04 04:02:09,000 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:09,000 | INFO | gpu_engine | Payload size (b64 chars): 272636
+2026-02-04 04:02:09,000 | INFO | gpu_engine | Decoded image bytes: 204475
+2026-02-04 04:02:09,025 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:09,063 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:09,064 | INFO | gpu_engine | Match → name=Naveen, sim=0.648, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:09,064 | INFO | gpu_engine | Frame processed in 64.30 ms
+2026-02-04 04:02:09,257 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:09,258 | INFO | gpu_engine | Payload size (b64 chars): 273848
+2026-02-04 04:02:09,258 | INFO | gpu_engine | Decoded image bytes: 205384
+2026-02-04 04:02:09,282 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:09,330 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:09,331 | INFO | gpu_engine | Match → name=Naveen, sim=0.643, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:09,331 | INFO | gpu_engine | Frame processed in 73.24 ms
+2026-02-04 04:02:09,523 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:09,523 | INFO | gpu_engine | Payload size (b64 chars): 291292
+2026-02-04 04:02:09,524 | INFO | gpu_engine | Decoded image bytes: 218468
+2026-02-04 04:02:09,552 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:09,599 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:09,599 | INFO | gpu_engine | Match → name=Naveen, sim=0.668, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:09,599 | INFO | gpu_engine | Frame processed in 75.79 ms
+2026-02-04 04:02:09,786 | INFO | gpu_engine | 📥 /process called
+2026-02-04 04:02:09,786 | INFO | gpu_engine | Payload size (b64 chars): 289580
+2026-02-04 04:02:09,786 | INFO | gpu_engine | Decoded image bytes: 217185
+2026-02-04 04:02:09,812 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 04:02:09,868 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 04:02:09,868 | INFO | gpu_engine | Match → name=Naveen, sim=0.666, cat=employee, person_id=3eb986ef-2db8-4b51-8541-9afc2fa5d1cb
+2026-02-04 04:02:09,869 | INFO | gpu_engine | Frame processed in 82.63 ms
+2026-02-04 10:10:27,084 | INFO | gpu_engine | Loading YOLO face detector...
+2026-02-04 10:10:27,297 | INFO | gpu_engine | YOLO running on CUDA
+2026-02-04 10:10:27,297 | INFO | gpu_engine | Loading InsightFace buffalo_s...
+2026-02-04 10:10:27,689 | INFO | gpu_engine | InsightFace model ready
+2026-02-04 10:10:27,689 | INFO | gpu_engine | Loaded 6 faces from DB for recognition
+2026-02-04 10:10:27,709 | INFO | gpu_engine | 🚀 Starting GPU Face Engine on :8000
+2026-02-04 10:13:04,971 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:04,971 | INFO | gpu_engine | Payload size (b64 chars): 1820616
+2026-02-04 10:13:04,972 | INFO | gpu_engine | Decoded image bytes: 1365462
+2026-02-04 10:13:07,225 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:07,235 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:07,235 | INFO | gpu_engine | Frame processed in 2264.44 ms
+2026-02-04 10:13:07,314 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:07,314 | INFO | gpu_engine | Payload size (b64 chars): 1807352
+2026-02-04 10:13:07,315 | INFO | gpu_engine | Decoded image bytes: 1355514
+2026-02-04 10:13:07,367 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:07,376 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:07,377 | INFO | gpu_engine | Frame processed in 62.48 ms
+2026-02-04 10:13:07,449 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:07,449 | INFO | gpu_engine | Payload size (b64 chars): 1797204
+2026-02-04 10:13:07,451 | INFO | gpu_engine | Decoded image bytes: 1347901
+2026-02-04 10:13:07,498 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:07,507 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:07,508 | INFO | gpu_engine | Frame processed in 58.40 ms
+2026-02-04 10:13:07,588 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:07,588 | INFO | gpu_engine | Payload size (b64 chars): 1790468
+2026-02-04 10:13:07,589 | INFO | gpu_engine | Decoded image bytes: 1342851
+2026-02-04 10:13:07,627 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:07,637 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:07,637 | INFO | gpu_engine | Frame processed in 49.77 ms
+2026-02-04 10:13:07,717 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:07,717 | INFO | gpu_engine | Payload size (b64 chars): 1778508
+2026-02-04 10:13:07,719 | INFO | gpu_engine | Decoded image bytes: 1333880
+2026-02-04 10:13:07,755 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:07,766 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:07,766 | INFO | gpu_engine | Frame processed in 48.68 ms
+2026-02-04 10:13:07,845 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:07,845 | INFO | gpu_engine | Payload size (b64 chars): 1652152
+2026-02-04 10:13:07,846 | INFO | gpu_engine | Decoded image bytes: 1239113
+2026-02-04 10:13:07,888 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:08,494 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 10:13:08,495 | INFO | gpu_engine | Match → name=Unknown, sim=0.141, cat=unknown, person_id=
+2026-02-04 10:13:08,495 | INFO | gpu_engine | Frame processed in 649.58 ms
+2026-02-04 10:13:08,586 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:08,586 | INFO | gpu_engine | Payload size (b64 chars): 1396820
+2026-02-04 10:13:08,587 | INFO | gpu_engine | Decoded image bytes: 1047613
+2026-02-04 10:13:08,639 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:08,656 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:08,657 | INFO | gpu_engine | Frame processed in 70.53 ms
+2026-02-04 10:13:08,734 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:08,734 | INFO | gpu_engine | Payload size (b64 chars): 1427404
+2026-02-04 10:13:08,735 | INFO | gpu_engine | Decoded image bytes: 1070551
+2026-02-04 10:13:08,771 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:08,780 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:08,780 | INFO | gpu_engine | Frame processed in 46.06 ms
+2026-02-04 10:13:08,853 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:08,854 | INFO | gpu_engine | Payload size (b64 chars): 1407960
+2026-02-04 10:13:08,855 | INFO | gpu_engine | Decoded image bytes: 1055969
+2026-02-04 10:13:08,889 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:08,898 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:08,899 | INFO | gpu_engine | Frame processed in 45.09 ms
+2026-02-04 10:13:08,976 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:08,976 | INFO | gpu_engine | Payload size (b64 chars): 1442704
+2026-02-04 10:13:08,978 | INFO | gpu_engine | Decoded image bytes: 1082026
+2026-02-04 10:13:09,013 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:09,023 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:09,023 | INFO | gpu_engine | Frame processed in 46.91 ms
+2026-02-04 10:13:09,096 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:09,096 | INFO | gpu_engine | Payload size (b64 chars): 1668136
+2026-02-04 10:13:09,097 | INFO | gpu_engine | Decoded image bytes: 1251101
+2026-02-04 10:13:09,135 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:09,144 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:09,144 | INFO | gpu_engine | Frame processed in 48.22 ms
+2026-02-04 10:13:09,218 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:09,218 | INFO | gpu_engine | Payload size (b64 chars): 1674224
+2026-02-04 10:13:09,220 | INFO | gpu_engine | Decoded image bytes: 1255666
+2026-02-04 10:13:09,257 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:09,268 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:09,268 | INFO | gpu_engine | Frame processed in 49.93 ms
+2026-02-04 10:13:09,347 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:09,347 | INFO | gpu_engine | Payload size (b64 chars): 1684720
+2026-02-04 10:13:09,348 | INFO | gpu_engine | Decoded image bytes: 1263539
+2026-02-04 10:13:09,385 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:09,394 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:09,394 | INFO | gpu_engine | Frame processed in 47.19 ms
+2026-02-04 10:13:09,746 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:09,746 | INFO | gpu_engine | Payload size (b64 chars): 1690052
+2026-02-04 10:13:09,747 | INFO | gpu_engine | Decoded image bytes: 1267538
+2026-02-04 10:13:09,783 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:09,793 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:09,793 | INFO | gpu_engine | Frame processed in 47.21 ms
+2026-02-04 10:13:10,144 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:10,144 | INFO | gpu_engine | Payload size (b64 chars): 1694216
+2026-02-04 10:13:10,146 | INFO | gpu_engine | Decoded image bytes: 1270661
+2026-02-04 10:13:10,183 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:10,193 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:10,193 | INFO | gpu_engine | Frame processed in 48.77 ms
+2026-02-04 10:13:10,544 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:10,545 | INFO | gpu_engine | Payload size (b64 chars): 1730528
+2026-02-04 10:13:10,546 | INFO | gpu_engine | Decoded image bytes: 1297894
+2026-02-04 10:13:10,583 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:10,592 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:10,592 | INFO | gpu_engine | Frame processed in 47.86 ms
+2026-02-04 10:13:10,947 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:10,947 | INFO | gpu_engine | Payload size (b64 chars): 1611156
+2026-02-04 10:13:10,948 | INFO | gpu_engine | Decoded image bytes: 1208365
+2026-02-04 10:13:10,985 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:10,995 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:10,996 | INFO | gpu_engine | Frame processed in 48.34 ms
+2026-02-04 10:13:11,347 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:11,347 | INFO | gpu_engine | Payload size (b64 chars): 1642928
+2026-02-04 10:13:11,348 | INFO | gpu_engine | Decoded image bytes: 1232196
+2026-02-04 10:13:11,389 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:11,398 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:11,398 | INFO | gpu_engine | Frame processed in 50.90 ms
+2026-02-04 10:13:11,746 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:11,746 | INFO | gpu_engine | Payload size (b64 chars): 1652740
+2026-02-04 10:13:11,747 | INFO | gpu_engine | Decoded image bytes: 1239555
+2026-02-04 10:13:11,783 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:11,793 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:11,793 | INFO | gpu_engine | Frame processed in 47.33 ms
+2026-02-04 10:13:12,142 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:12,142 | INFO | gpu_engine | Payload size (b64 chars): 1664296
+2026-02-04 10:13:12,143 | INFO | gpu_engine | Decoded image bytes: 1248220
+2026-02-04 10:13:12,179 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:12,188 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:12,188 | INFO | gpu_engine | Frame processed in 46.31 ms
+2026-02-04 10:13:12,544 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:12,544 | INFO | gpu_engine | Payload size (b64 chars): 1784500
+2026-02-04 10:13:12,545 | INFO | gpu_engine | Decoded image bytes: 1338375
+2026-02-04 10:13:12,586 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:12,595 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:12,595 | INFO | gpu_engine | Frame processed in 51.28 ms
+2026-02-04 10:13:12,946 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:12,946 | INFO | gpu_engine | Payload size (b64 chars): 1781380
+2026-02-04 10:13:12,948 | INFO | gpu_engine | Decoded image bytes: 1336034
+2026-02-04 10:13:12,984 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:12,995 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:12,995 | INFO | gpu_engine | Frame processed in 48.81 ms
+2026-02-04 10:13:13,347 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:13,347 | INFO | gpu_engine | Payload size (b64 chars): 1780060
+2026-02-04 10:13:13,349 | INFO | gpu_engine | Decoded image bytes: 1335043
+2026-02-04 10:13:13,387 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:13,396 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:13,397 | INFO | gpu_engine | Frame processed in 49.18 ms
+2026-02-04 10:13:29,668 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:29,668 | INFO | gpu_engine | Payload size (b64 chars): 1744848
+2026-02-04 10:13:29,669 | INFO | gpu_engine | Decoded image bytes: 1308636
+2026-02-04 10:13:29,711 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:29,721 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:29,721 | INFO | gpu_engine | Frame processed in 52.80 ms
+2026-02-04 10:13:29,864 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:29,864 | INFO | gpu_engine | Payload size (b64 chars): 1735252
+2026-02-04 10:13:29,866 | INFO | gpu_engine | Decoded image bytes: 1301439
+2026-02-04 10:13:29,902 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:29,911 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:29,912 | INFO | gpu_engine | Frame processed in 47.55 ms
+2026-02-04 10:13:30,081 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:30,081 | INFO | gpu_engine | Payload size (b64 chars): 1732932
+2026-02-04 10:13:30,083 | INFO | gpu_engine | Decoded image bytes: 1299697
+2026-02-04 10:13:30,120 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:30,132 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:30,133 | INFO | gpu_engine | Frame processed in 51.19 ms
+2026-02-04 10:13:30,397 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:30,397 | INFO | gpu_engine | Payload size (b64 chars): 1571864
+2026-02-04 10:13:30,398 | INFO | gpu_engine | Decoded image bytes: 1178897
+2026-02-04 10:13:30,433 | INFO | gpu_engine | YOLO faces detected: 2
+2026-02-04 10:13:30,443 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:30,443 | INFO | gpu_engine | Frame processed in 46.20 ms
+2026-02-04 10:13:30,795 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:30,795 | INFO | gpu_engine | Payload size (b64 chars): 1558456
+2026-02-04 10:13:30,796 | INFO | gpu_engine | Decoded image bytes: 1168841
+2026-02-04 10:13:30,832 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:30,841 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:30,841 | INFO | gpu_engine | Frame processed in 45.86 ms
+2026-02-04 10:13:31,195 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:31,196 | INFO | gpu_engine | Payload size (b64 chars): 1641236
+2026-02-04 10:13:31,197 | INFO | gpu_engine | Decoded image bytes: 1230925
+2026-02-04 10:13:31,232 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:31,242 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:31,242 | INFO | gpu_engine | Frame processed in 46.55 ms
+2026-02-04 10:13:31,596 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:31,597 | INFO | gpu_engine | Payload size (b64 chars): 1651712
+2026-02-04 10:13:31,598 | INFO | gpu_engine | Decoded image bytes: 1238783
+2026-02-04 10:13:31,634 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:31,643 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:31,643 | INFO | gpu_engine | Frame processed in 46.35 ms
+2026-02-04 10:13:31,996 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:31,996 | INFO | gpu_engine | Payload size (b64 chars): 1648564
+2026-02-04 10:13:31,997 | INFO | gpu_engine | Decoded image bytes: 1236423
+2026-02-04 10:13:32,032 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:32,045 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:32,045 | INFO | gpu_engine | Frame processed in 49.46 ms
+2026-02-04 10:13:32,396 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:32,396 | INFO | gpu_engine | Payload size (b64 chars): 1648112
+2026-02-04 10:13:32,397 | INFO | gpu_engine | Decoded image bytes: 1236082
+2026-02-04 10:13:32,433 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:32,442 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:32,442 | INFO | gpu_engine | Frame processed in 46.51 ms
+2026-02-04 10:13:32,797 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:32,797 | INFO | gpu_engine | Payload size (b64 chars): 1645292
+2026-02-04 10:13:32,798 | INFO | gpu_engine | Decoded image bytes: 1233969
+2026-02-04 10:13:32,832 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:32,842 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:32,842 | INFO | gpu_engine | Frame processed in 44.99 ms
+2026-02-04 10:13:33,196 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:33,196 | INFO | gpu_engine | Payload size (b64 chars): 1676372
+2026-02-04 10:13:33,197 | INFO | gpu_engine | Decoded image bytes: 1257278
+2026-02-04 10:13:33,233 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:33,244 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:33,244 | INFO | gpu_engine | Frame processed in 47.63 ms
+2026-02-04 10:13:57,965 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:57,965 | INFO | gpu_engine | Payload size (b64 chars): 1443484
+2026-02-04 10:13:57,966 | INFO | gpu_engine | Decoded image bytes: 1082612
+2026-02-04 10:13:58,020 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:58,050 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 10:13:58,051 | INFO | gpu_engine | Match → name=Unknown, sim=0.119, cat=unknown, person_id=
+2026-02-04 10:13:58,051 | INFO | gpu_engine | Frame processed in 85.76 ms
+2026-02-04 10:13:58,214 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:58,214 | INFO | gpu_engine | Payload size (b64 chars): 1484232
+2026-02-04 10:13:58,215 | INFO | gpu_engine | Decoded image bytes: 1113172
+2026-02-04 10:13:58,251 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:58,302 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 10:13:58,302 | INFO | gpu_engine | Match → name=Unknown, sim=0.097, cat=unknown, person_id=
+2026-02-04 10:13:58,302 | INFO | gpu_engine | Frame processed in 88.37 ms
+2026-02-04 10:13:58,474 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:58,474 | INFO | gpu_engine | Payload size (b64 chars): 1466432
+2026-02-04 10:13:58,475 | INFO | gpu_engine | Decoded image bytes: 1099823
+2026-02-04 10:13:58,510 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:58,588 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 10:13:58,588 | INFO | gpu_engine | Match → name=Unknown, sim=0.176, cat=unknown, person_id=
+2026-02-04 10:13:58,589 | INFO | gpu_engine | Frame processed in 114.43 ms
+2026-02-04 10:13:58,765 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:58,765 | INFO | gpu_engine | Payload size (b64 chars): 1441644
+2026-02-04 10:13:58,766 | INFO | gpu_engine | Decoded image bytes: 1081232
+2026-02-04 10:13:58,802 | INFO | gpu_engine | YOLO faces detected: 1
+2026-02-04 10:13:58,859 | INFO | gpu_engine | InsightFace faces detected: 1
+2026-02-04 10:13:58,859 | INFO | gpu_engine | Match → name=Person2, sim=0.326, cat=employee, person_id=d90236c2-697f-47f2-9b74-87788721648a
+2026-02-04 10:13:58,860 | INFO | gpu_engine | Frame processed in 94.76 ms
+2026-02-04 10:13:59,085 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:59,085 | INFO | gpu_engine | Payload size (b64 chars): 1437464
+2026-02-04 10:13:59,086 | INFO | gpu_engine | Decoded image bytes: 1078096
+2026-02-04 10:13:59,121 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:59,131 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:59,132 | INFO | gpu_engine | Frame processed in 46.42 ms
+2026-02-04 10:13:59,483 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:59,483 | INFO | gpu_engine | Payload size (b64 chars): 1437732
+2026-02-04 10:13:59,484 | INFO | gpu_engine | Decoded image bytes: 1078297
+2026-02-04 10:13:59,519 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:59,528 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:59,528 | INFO | gpu_engine | Frame processed in 45.08 ms
+2026-02-04 10:13:59,885 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:13:59,885 | INFO | gpu_engine | Payload size (b64 chars): 1478436
+2026-02-04 10:13:59,886 | INFO | gpu_engine | Decoded image bytes: 1108825
+2026-02-04 10:13:59,922 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:13:59,932 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:13:59,933 | INFO | gpu_engine | Frame processed in 47.34 ms
+2026-02-04 10:14:00,284 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:00,284 | INFO | gpu_engine | Payload size (b64 chars): 1493500
+2026-02-04 10:14:00,285 | INFO | gpu_engine | Decoded image bytes: 1120124
+2026-02-04 10:14:00,321 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:00,330 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:00,331 | INFO | gpu_engine | Frame processed in 46.54 ms
+2026-02-04 10:14:00,684 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:00,685 | INFO | gpu_engine | Payload size (b64 chars): 1506652
+2026-02-04 10:14:00,686 | INFO | gpu_engine | Decoded image bytes: 1129988
+2026-02-04 10:14:00,722 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:00,732 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:00,732 | INFO | gpu_engine | Frame processed in 47.47 ms
+2026-02-04 10:14:01,082 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:01,082 | INFO | gpu_engine | Payload size (b64 chars): 1514552
+2026-02-04 10:14:01,083 | INFO | gpu_engine | Decoded image bytes: 1135914
+2026-02-04 10:14:01,117 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:01,125 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:01,125 | INFO | gpu_engine | Frame processed in 42.99 ms
+2026-02-04 10:14:01,482 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:01,482 | INFO | gpu_engine | Payload size (b64 chars): 1479748
+2026-02-04 10:14:01,483 | INFO | gpu_engine | Decoded image bytes: 1109811
+2026-02-04 10:14:01,518 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:01,528 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:01,528 | INFO | gpu_engine | Frame processed in 46.58 ms
+2026-02-04 10:14:01,885 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:01,885 | INFO | gpu_engine | Payload size (b64 chars): 1497652
+2026-02-04 10:14:01,887 | INFO | gpu_engine | Decoded image bytes: 1123238
+2026-02-04 10:14:01,925 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:01,939 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:01,939 | INFO | gpu_engine | Frame processed in 54.15 ms
+2026-02-04 10:14:02,292 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:02,292 | INFO | gpu_engine | Payload size (b64 chars): 1532364
+2026-02-04 10:14:02,293 | INFO | gpu_engine | Decoded image bytes: 1149273
+2026-02-04 10:14:02,332 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:02,341 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:02,341 | INFO | gpu_engine | Frame processed in 48.68 ms
+2026-02-04 10:14:02,685 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:02,685 | INFO | gpu_engine | Payload size (b64 chars): 1512468
+2026-02-04 10:14:02,686 | INFO | gpu_engine | Decoded image bytes: 1134349
+2026-02-04 10:14:02,720 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:02,730 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:02,730 | INFO | gpu_engine | Frame processed in 45.06 ms
+2026-02-04 10:14:03,082 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:03,083 | INFO | gpu_engine | Payload size (b64 chars): 1541876
+2026-02-04 10:14:03,084 | INFO | gpu_engine | Decoded image bytes: 1156405
+2026-02-04 10:14:03,129 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:03,138 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:03,139 | INFO | gpu_engine | Frame processed in 55.88 ms
+2026-02-04 10:14:03,482 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:03,482 | INFO | gpu_engine | Payload size (b64 chars): 1505360
+2026-02-04 10:14:03,483 | INFO | gpu_engine | Decoded image bytes: 1129018
+2026-02-04 10:14:03,519 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:03,528 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:03,528 | INFO | gpu_engine | Frame processed in 46.33 ms
+2026-02-04 10:14:03,885 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:03,885 | INFO | gpu_engine | Payload size (b64 chars): 1537624
+2026-02-04 10:14:03,886 | INFO | gpu_engine | Decoded image bytes: 1153217
+2026-02-04 10:14:03,923 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:03,934 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:03,935 | INFO | gpu_engine | Frame processed in 49.65 ms
+2026-02-04 10:14:04,290 | INFO | gpu_engine | 📥 /process called
+2026-02-04 10:14:04,290 | INFO | gpu_engine | Payload size (b64 chars): 1559788
+2026-02-04 10:14:04,291 | INFO | gpu_engine | Decoded image bytes: 1169841
+2026-02-04 10:14:04,326 | INFO | gpu_engine | YOLO faces detected: 0
+2026-02-04 10:14:04,336 | INFO | gpu_engine | InsightFace faces detected: 0
+2026-02-04 10:14:04,336 | INFO | gpu_engine | Frame processed in 46.61 ms

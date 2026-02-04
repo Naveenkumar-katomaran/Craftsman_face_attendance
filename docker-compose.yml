@@ -1,0 +1,74 @@
+services:
+  gpu_engine:
+    container_name: gpu_face_engine
+    build:
+      context: .
+      dockerfile: Dockerfile
+    runtime: nvidia
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./models:/app/models
+      - ./DB:/app/DB
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  # face_streamer:
+  #   container_name: face_streamer
+  #   build:
+  #     context: .
+  #     dockerfile: Dockerfile.streamer
+  #   env_file:
+  #     - .env
+  #   depends_on:
+  #     - gpu_engine
+  #   volumes:
+  #     - ./logs:/app/logs
+  #   restart: unless-stopped
+
+
+
+  face_streamer_entry:
+    container_name: face_streamer_entry
+    build:
+      context: .
+      dockerfile: Dockerfile.streamer
+    env_file:
+      - .env
+    environment:
+      - RTSP_URL=rtsp://admin:Fr@123456@192.168.12.201:554/media/video1
+      -  CAMERA_ID=83dde245-5df6-4211-aa4d-cef91be9e9d1
+      -  ATTENDANCE_TYPE=IN
+    depends_on:
+      - gpu_engine
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  
+  face_streamer_exit:
+    container_name: face_streamer_exit
+    build:
+      context: .
+      dockerfile: Dockerfile.streamer
+    env_file:
+      - .env
+    environment:
+      - RTSP_URL=rtsp://admin:Fr@123456@192.168.12.201:554/media/video1
+      -  CAMERA_ID=df8434be-5fba-4e85-b4ff-bef63631ef11
+      -  ATTENDANCE_TYPE=OUT
+    depends_on:
+      - gpu_engine
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped

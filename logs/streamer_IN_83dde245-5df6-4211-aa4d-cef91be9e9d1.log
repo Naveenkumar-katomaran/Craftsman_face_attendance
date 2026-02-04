@@ -1,0 +1,605 @@
+2026-02-04 09:28:38,182 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [GUI] No display available - running in headless mode
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API] Started 3 API worker thread(s)
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [STREAMER] Starting Face Recognition Streamer...
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] RTSP_URL = rtsp://10.217.37.103:8080/h264.sdp
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] ENGINE_URL = http://localhost:8000/process
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Processing every 8 frames
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Deduplication time window: 30 seconds
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Attendance API: https://kato-bms-api.surveillant.tech/api/v1/attendences
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Attempting to open stream: rtsp://10.217.37.103:8080/h264.sdp
+2026-02-04 09:28:38,185 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Open attempt 1/3 using FFmpeg backend...
+2026-02-04 09:28:38,359 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] SUCCESS! Stream opened: 1920x1080 @ 30.0 FPS
+2026-02-04 09:28:39,136 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=274364 chars
+2026-02-04 09:28:39,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:39,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:39,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:39,399 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=269312 chars
+2026-02-04 09:28:39,674 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=268740 chars
+2026-02-04 09:28:39,933 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=218876 chars
+2026-02-04 09:28:40,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:40,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:40,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:40,201 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=260956 chars
+2026-02-04 09:28:40,467 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=188684 chars
+2026-02-04 09:28:40,732 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=243336 chars
+2026-02-04 09:28:41,001 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=269936 chars
+2026-02-04 09:28:41,185 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:41,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:41,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:41,266 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=254824 chars
+2026-02-04 09:28:41,532 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=182496 chars
+2026-02-04 09:28:41,799 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=243752 chars
+2026-02-04 09:28:42,068 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=291336 chars
+2026-02-04 09:28:42,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:42,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:42,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:42,332 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=263684 chars
+2026-02-04 09:28:42,600 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=227148 chars
+2026-02-04 09:28:42,868 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=273720 chars
+2026-02-04 09:28:43,141 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=255056 chars
+2026-02-04 09:28:43,186 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:43,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:43,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:43,397 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=256116 chars
+2026-02-04 09:28:43,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=293780 chars
+2026-02-04 09:28:43,757 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ATTENDANCE QUEUED] person_id=3eb986ef name='Naveen' type=IN
+2026-02-04 09:28:43,763 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] data={'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': '3eb986ef-2db8-4b51-8541-9afc2fa5d1cb', 'name': 'Naveen', 'attendance_type': 'IN', 'entry_time': '2026-02-04T09:28:43.757446+05:30'}
+2026-02-04 09:28:43,763 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] files=['entry_photo_file']
+2026-02-04 09:28:43,763 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending payload → {'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': '3eb986ef-2db8-4b51-8541-9afc2fa5d1cb', 'name': 'Naveen', 'attendance_type': 'IN', 'entry_time': '2026-02-04T09:28:43.757446+05:30'}
+2026-02-04 09:28:43,763 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending files → ['entry_photo_file']
+2026-02-04 09:28:43,768 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,779 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,785 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,802 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,826 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,861 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,893 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:43,929 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=320416 chars
+2026-02-04 09:28:44,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:44,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:44,204 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=285304 chars
+2026-02-04 09:28:44,312 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,321 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,330 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,333 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,342 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,360 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,400 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,433 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,466 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=212560 chars
+2026-02-04 09:28:44,578 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,589 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,593 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,597 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,601 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,627 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,665 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,696 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 09:28:44,729 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=251932 chars
+2026-02-04 09:28:44,832 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,839 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,845 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,849 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,861 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,893 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,927 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:44,960 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,003 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=262680 chars
+2026-02-04 09:28:45,103 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,113 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,129 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:45,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:45,243 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,244 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API SUCCESS] 201 | person_id=3eb986ef | name=Naveen
+2026-02-04 09:28:45,252 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,255 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,262 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,267 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,274 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=251800 chars
+2026-02-04 09:28:45,394 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,404 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,407 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,507 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,510 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,518 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,521 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,525 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 09:28:45,535 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=263852 chars
+2026-02-04 09:28:45,798 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=267900 chars
+2026-02-04 09:28:46,064 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=259920 chars
+2026-02-04 09:28:46,187 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:46,188 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:46,245 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:46,333 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=260716 chars
+2026-02-04 09:28:46,460 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,465 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,468 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,566 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,569 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,575 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,577 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,585 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,599 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=256060 chars
+2026-02-04 09:28:46,733 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,739 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,745 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 09:28:46,825 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:46,834 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:46,840 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:46,847 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:46,850 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:46,861 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=263620 chars
+2026-02-04 09:28:47,128 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=260272 chars
+2026-02-04 09:28:47,188 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:47,190 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:47,229 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:47,239 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 09:28:47,247 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 09:28:47,252 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:19,402 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [GUI] No display available - running in headless mode
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API] Started 3 API worker thread(s)
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [STREAMER] Starting Face Recognition Streamer...
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] RTSP_URL = rtsp://10.217.37.103:8080/h264.sdp
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] ENGINE_URL = http://gpu_engine:8000/process
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Processing every 8 frames
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Deduplication time window: 30 seconds
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Attendance API: https://kato-bms-api.surveillant.tech/api/v1/attendences
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Attempting to open stream: rtsp://10.217.37.103:8080/h264.sdp
+2026-02-04 04:01:19,405 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Open attempt 1/3 using FFmpeg backend...
+2026-02-04 04:01:20,142 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] SUCCESS! Stream opened: 1920x1080 @ 30.0 FPS
+2026-02-04 04:01:20,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:20,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:20,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:21,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:21,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:21,405 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:22,406 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:22,406 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:22,406 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:22,427 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=249540 chars
+2026-02-04 04:01:22,434 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Request failed: HTTPConnectionPool(host='gpu_engine', port=8000): Max retries exceeded with url: /process (Caused by NewConnectionError("HTTPConnection(host='gpu_engine', port=8000): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-02-04 04:01:22,694 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=250436 chars
+2026-02-04 04:01:22,696 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Request failed: HTTPConnectionPool(host='gpu_engine', port=8000): Max retries exceeded with url: /process (Caused by NewConnectionError("HTTPConnection(host='gpu_engine', port=8000): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-02-04 04:01:22,961 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=168320 chars
+2026-02-04 04:01:22,962 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Request failed: HTTPConnectionPool(host='gpu_engine', port=8000): Max retries exceeded with url: /process (Caused by NewConnectionError("HTTPConnection(host='gpu_engine', port=8000): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-02-04 04:01:23,225 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=198312 chars
+2026-02-04 04:01:23,228 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Request failed: HTTPConnectionPool(host='gpu_engine', port=8000): Max retries exceeded with url: /process (Caused by NewConnectionError("HTTPConnection(host='gpu_engine', port=8000): Failed to establish a new connection: [Errno 111] Connection refused"))
+2026-02-04 04:01:23,406 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:23,406 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:23,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:23,493 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=201876 chars
+2026-02-04 04:01:23,667 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ATTENDANCE QUEUED] person_id=3eb986ef name='Naveen' type=IN
+2026-02-04 04:01:23,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] data={'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': '3eb986ef-2db8-4b51-8541-9afc2fa5d1cb', 'name': 'Naveen', 'attendance_type': 'IN', 'entry_time': '2026-02-04 09:31:23.667511 +0530'}
+2026-02-04 04:01:23,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] files=['entry_photo_file']
+2026-02-04 04:01:23,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending payload → {'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': '3eb986ef-2db8-4b51-8541-9afc2fa5d1cb', 'name': 'Naveen', 'attendance_type': 'IN', 'entry_time': '2026-02-04 09:31:23.667511 +0530'}
+2026-02-04 04:01:23,670 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending files → ['entry_photo_file']
+2026-02-04 04:01:23,672 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,674 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,675 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,677 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,696 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,719 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,761 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=204264 chars
+2026-02-04 04:01:23,839 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,845 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,848 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,855 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,888 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,922 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,953 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:23,990 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,025 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=212972 chars
+2026-02-04 04:01:24,098 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,105 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,111 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,120 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,157 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,186 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,219 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,256 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,296 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=227232 chars
+2026-02-04 04:01:24,379 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,384 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,388 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,390 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,407 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:24,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:24,423 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,453 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,492 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,520 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,554 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=222128 chars
+2026-02-04 04:01:24,637 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,643 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,648 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 0s ago)
+2026-02-04 04:01:24,655 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,690 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,719 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,762 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,787 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,825 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=226172 chars
+2026-02-04 04:01:24,892 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,896 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,900 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,909 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API SUCCESS] 201 | person_id=3eb986ef | name=Naveen
+2026-02-04 04:01:24,922 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,955 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:24,998 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,020 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,053 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,096 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=229420 chars
+2026-02-04 04:01:25,166 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,172 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,173 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,189 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,220 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,254 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,287 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,320 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,359 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=234000 chars
+2026-02-04 04:01:25,407 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:25,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:25,456 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,461 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,469 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,475 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,491 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,517 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,553 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,588 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 1s ago)
+2026-02-04 04:01:25,623 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=255188 chars
+2026-02-04 04:01:25,688 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,694 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,700 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,721 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,751 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,788 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,825 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,856 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,890 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=247080 chars
+2026-02-04 04:01:25,910 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:25,970 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,977 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,981 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:25,993 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,025 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,060 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,103 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,124 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,158 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=250604 chars
+2026-02-04 04:01:26,222 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,226 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,235 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,257 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,295 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,325 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,357 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,391 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,407 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:26,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:26,426 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=246876 chars
+2026-02-04 04:01:26,495 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,499 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,504 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,525 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,558 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,587 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,633 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 2s ago)
+2026-02-04 04:01:26,668 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,689 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=244952 chars
+2026-02-04 04:01:26,771 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,778 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,780 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,788 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,823 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,859 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,891 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,911 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:26,923 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:26,961 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=240072 chars
+2026-02-04 04:01:27,036 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,042 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,045 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,056 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,094 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,124 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,154 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,192 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,229 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=241052 chars
+2026-02-04 04:01:27,293 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,296 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,300 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,321 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,359 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,389 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,407 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:27,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:27,425 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,456 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,489 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=243428 chars
+2026-02-04 04:01:27,565 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,570 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,573 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,589 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,630 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 3s ago)
+2026-02-04 04:01:27,658 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,690 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,723 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,764 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=247100 chars
+2026-02-04 04:01:27,892 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,896 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,901 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,904 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,908 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,911 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:27,922 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,949 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:27,984 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,024 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=237652 chars
+2026-02-04 04:01:28,104 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,109 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,115 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,118 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,155 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,183 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,216 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,251 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,285 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=250072 chars
+2026-02-04 04:01:28,356 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,362 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,365 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,385 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:28,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:28,418 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,450 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,483 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,517 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,555 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=244020 chars
+2026-02-04 04:01:28,622 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,627 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,635 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 4s ago)
+2026-02-04 04:01:28,652 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,684 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,716 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,750 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,784 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,818 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=244820 chars
+2026-02-04 04:01:28,886 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,892 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,896 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,911 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:28,917 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,951 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:28,984 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,018 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,053 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,093 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=254552 chars
+2026-02-04 04:01:29,155 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,160 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,164 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,187 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,219 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,250 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,285 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,320 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,354 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=247960 chars
+2026-02-04 04:01:29,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:29,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:29,443 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,446 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,449 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,451 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,486 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,517 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,552 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,585 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 5s ago)
+2026-02-04 04:01:29,621 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=253136 chars
+2026-02-04 04:01:29,720 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,726 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,731 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,737 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,753 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,783 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,819 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,857 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,889 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=250144 chars
+2026-02-04 04:01:29,911 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:29,974 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,979 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,985 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:29,999 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,017 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,049 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,243 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,247 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,258 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=253424 chars
+2026-02-04 04:01:30,329 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,333 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,339 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,344 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,347 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,350 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:30,409 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:30,509 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,511 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,515 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=255208 chars
+2026-02-04 04:01:30,588 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,593 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,596 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,598 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,603 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,609 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 6s ago)
+2026-02-04 04:01:30,775 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,778 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,787 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=249048 chars
+2026-02-04 04:01:30,906 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,912 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:30,912 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,916 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,920 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,923 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:30,926 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,030 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,033 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,040 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=221080 chars
+2026-02-04 04:01:31,142 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,146 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,148 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,151 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,154 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,157 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,296 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,300 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,307 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=236740 chars
+2026-02-04 04:01:31,391 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,397 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,403 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,408 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:31,409 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:31,409 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,412 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,415 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,562 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,564 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,568 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=238820 chars
+2026-02-04 04:01:31,635 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,640 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,645 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 7s ago)
+2026-02-04 04:01:31,650 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,654 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,658 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,832 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,833 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,842 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=247440 chars
+2026-02-04 04:01:31,912 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:31,914 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,920 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,922 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,925 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,930 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:31,933 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,098 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,100 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,104 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=255884 chars
+2026-02-04 04:01:32,187 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,191 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,197 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,199 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,201 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,206 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,363 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,365 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,375 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=260224 chars
+2026-02-04 04:01:32,409 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:32,409 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:32,445 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,450 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,455 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,458 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,462 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,465 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,627 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,628 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 8s ago)
+2026-02-04 04:01:32,633 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=258132 chars
+2026-02-04 04:01:32,729 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,731 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,733 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,735 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,737 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,739 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,894 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,895 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,905 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=257516 chars
+2026-02-04 04:01:32,912 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 04:01:32,988 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,994 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:32,999 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,002 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,004 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,007 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,162 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,163 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,168 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=264960 chars
+2026-02-04 04:01:33,258 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,263 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,267 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,271 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,275 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 04:01:33,281 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for 3eb986ef... (last 9s ago)
+2026-02-04 10:13:55,881 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [GUI] Display available - GUI mode enabled
+2026-02-04 10:13:55,883 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API] Started 3 API worker thread(s)
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [STREAMER] Starting Face Recognition Streamer...
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] RTSP_URL = rtsp://admin:Fr@123456@192.168.12.201:554/media/video1
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] ENGINE_URL = http://localhost:8000/process
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Processing every 8 frames
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Deduplication time window: 30 seconds
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CONFIG] Attendance API: https://kato-bms-api.surveillant.tech/api/v1/attendences
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | ============================================================
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Attempting to open stream: rtsp://admin:Fr@123456@192.168.12.201:554/media/video1
+2026-02-04 10:13:55,884 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] Open attempt 1/3 using FFmpeg backend...
+2026-02-04 10:13:56,883 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:56,884 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:56,884 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:57,711 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [RTSP] SUCCESS! Stream opened: 3840x2160 @ 20.0 FPS
+2026-02-04 10:13:57,884 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:57,884 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:57,884 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:57,959 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1443484 chars
+2026-02-04 10:13:58,208 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1484232 chars
+2026-02-04 10:13:58,468 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1466432 chars
+2026-02-04 10:13:58,759 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1441644 chars
+2026-02-04 10:13:58,862 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ATTENDANCE QUEUED] person_id=d90236c2 name='Person2' type=IN
+2026-02-04 10:13:58,865 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] data={'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': 'd90236c2-697f-47f2-9b74-87788721648a', 'name': 'Person2', 'attendance_type': 'IN', 'entry_time': '2026-02-04T10:13:58.862448+05:30'}
+2026-02-04 10:13:58,865 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API PAYLOAD] files=['entry_photo_file']
+2026-02-04 10:13:58,865 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending payload → {'camera_id': '83dde245-5df6-4211-aa4d-cef91be9e9d1', 'person_id': 'd90236c2-697f-47f2-9b74-87788721648a', 'name': 'Person2', 'attendance_type': 'IN', 'entry_time': '2026-02-04T10:13:58.862448+05:30'}
+2026-02-04 10:13:58,865 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | Sending files → ['entry_photo_file']
+2026-02-04 10:13:58,878 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:58,885 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:58,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:58,901 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:58,921 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:58,937 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:58,951 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:58,971 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:59,016 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DEDUP] Suppressed duplicate attendance for d90236c2... (last 0s ago)
+2026-02-04 10:13:59,079 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1437464 chars
+2026-02-04 10:13:59,478 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1437732 chars
+2026-02-04 10:13:59,566 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API SUCCESS] 201 | person_id=d90236c2 | name=Person2
+2026-02-04 10:13:59,879 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1478436 chars
+2026-02-04 10:13:59,885 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:13:59,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:00,278 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1493500 chars
+2026-02-04 10:14:00,567 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:00,679 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1506652 chars
+2026-02-04 10:14:00,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:00,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:01,076 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1514552 chars
+2026-02-04 10:14:01,476 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1479748 chars
+2026-02-04 10:14:01,567 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:01,879 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1497652 chars
+2026-02-04 10:14:01,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:01,887 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:02,286 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1532364 chars
+2026-02-04 10:14:02,568 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:02,680 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1512468 chars
+2026-02-04 10:14:02,886 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:02,887 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:03,077 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1541876 chars
+2026-02-04 10:14:03,476 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1505360 chars
+2026-02-04 10:14:03,568 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:03,879 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1537624 chars
+2026-02-04 10:14:03,887 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:03,887 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:04,283 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [ENGINE] Sending frame → size=1559788 chars
+2026-02-04 10:14:04,568 | ERROR | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [API Worker] Exception: 
+2026-02-04 10:14:04,617 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [CLEANUP] Shutting down...
+2026-02-04 10:14:04,627 | INFO | streamer_IN_83dde245-5df6-4211-aa4d-cef91be9e9d1 | [DONE] Streamer stopped cleanly.

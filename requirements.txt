@@ -1,0 +1,6 @@
+opencv-python-headless
+numpy
+requests
+python-dotenv
+pytz
+scipy
